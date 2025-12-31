@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea573a9c733ed7e909a1b6cc78a0e9d5, type: 3}
+  m_Name: PatternBrush
+  m_EditorClassIdentifier:
+  Filters:
+  - {fileID: 11400000, guid: 5f235e52d8689bb4c85c92cc144f926a, type: 2}
+  - {fileID: 11400000, guid: 92c6ba815517f58469e07cfd0c61eda5, type: 2}
+  - {fileID: 11400000, guid: defd1507e5b9d884e92ef070e7c1e6b2, type: 2}
+  - {fileID: 11400000, guid: a7b3fa5451f5f634db47c83e8909e9c0, type: 2}
+  - {fileID: 11400000, guid: dbb3c9d303b1a4548a3c378684521278, type: 2}
+  - {fileID: 11400000, guid: d64df47dd098f1d4db5cca0d4b316823, type: 2}
+  - {fileID: 11400000, guid: 28e80cb77662d8746bc70d60e19c70e7, type: 2}
+  - {fileID: 11400000, guid: 127f1ae9369b3e444b8ce2376ae87250, type: 2}
+  - {fileID: 11400000, guid: ee57adb7538920e41a179ef94f4b018b, type: 2}
+  - {fileID: 11400000, guid: 3251c30443070fd4cbb35fc328d5e8f4, type: 2}
+  StartFilter: {fileID: 11400000, guid: 5f235e52d8689bb4c85c92cc144f926a, type: 2}
+  MinSize: {x: 2, y: 2}
+  BaseSize: {x: 80, y: 80}

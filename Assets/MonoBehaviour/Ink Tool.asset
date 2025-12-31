@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea573a9c733ed7e909a1b6cc78a0e9d5, type: 3}
+  m_Name: Ink Tool
+  m_EditorClassIdentifier:
+  Filters:
+  - {fileID: 11400000, guid: 53fad1c2fd8408040a3758a136293df7, type: 2}
+  - {fileID: 11400000, guid: 4bbb5576c8673b04ea23a018f69447e1, type: 2}
+  - {fileID: 11400000, guid: 1e388611c3628fc41afcb3a27bb67a40, type: 2}
+  - {fileID: 11400000, guid: a531055880e910845b17feb32f657328, type: 2}
+  - {fileID: 11400000, guid: 9c0cc7efdfd07f741b9dc3d41a8a20af, type: 2}
+  - {fileID: 11400000, guid: 39ae61e6a5053694c8868784e76bedb5, type: 2}
+  - {fileID: 11400000, guid: b96336c99f80f084c9e649c45e605e00, type: 2}
+  StartFilter: {fileID: 11400000, guid: 53fad1c2fd8408040a3758a136293df7, type: 2}
+  MinSize: {x: 2, y: 2}
+  BaseSize: {x: 80, y: 80}

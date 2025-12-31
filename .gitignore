@@ -1,0 +1,25 @@
+# Unity
+/Library
+/Temp
+/Obj
+/Build
+/Builds
+/Logs
+/UserSettings
+
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Never track these
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/

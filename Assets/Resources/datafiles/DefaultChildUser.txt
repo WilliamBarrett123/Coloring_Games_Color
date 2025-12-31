@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<StudentDatabase>
+    <Prefference>
+        <isMusicEnabled Value="0" />
+        <isSoundEnabled Value="0" />
+        <isReportGenerate Value="0" />
+        <isMoreApps Value="1" />
+        <isShop Value="1" />
+        <isOurStory Value="1" />
+        <isYotube Value="1" />
+        <isStickerHint Value="0" />
+        <isStampHelp Value="0" />
+        <isEnableSkip Value="0" />
+        <isVerbalPraise Value="0" />
+        <isModeTapToFill Value="0" />
+        <isModeFillColors Value="0" />
+        <isModeBlankSheet Value="0" />
+        <isModeGlowMode Value="0" />
+        <isModeWaterWow Value="0" />
+        <isModePixelColor Value="0" />
+        <isModeColorPages Value="0" />
+        <isModeEventBased Value="1" />
+        <isModeColorsByNumbers Value="" />
+        <ModeLevelOptions Value="1" />
+        <ModeLearnTill Value="2" />
+        <islucasRoom Value="1" />
+    </Prefference>
+    <ReportData></ReportData>
+    <StickersData></StickersData>
+    <GiftsData></GiftsData>
+    <StampsData></StampsData>
+</StudentDatabase>

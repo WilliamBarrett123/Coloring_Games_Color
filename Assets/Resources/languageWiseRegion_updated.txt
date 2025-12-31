@@ -1,0 +1,85 @@
+India,IN,Marathi,2
+India,IN,Hindi,1
+India,IN,Gujarati,3
+India,IN,Urdu,10
+India,IN,Punjabi,4
+India,IN,Telugu,5
+India,IN,Kannada,6
+India,IN,Tamil,7
+India,IN,Malayalam,8
+India,IN,Bhojpuri,9
+India,IN,Bengali,2
+Africa,ZA;CF,Swahili,1
+Africa,ZA;CF,Somali,1
+Africa,ZA;CF,Afrikaans,1
+Africa,ZA;CF,Zulu,1
+Africa,ZA;CF,Yoruba,1
+China,CN,ChineseSimplified,1
+China,CN,ChineseTraditional,1
+Srilanka,LK,Sinhala,1
+Israel,IL,Hebrew,1
+Brazil,BR,Portuguese,1
+Brazil,BR,German,2
+Germany,DR,German,1
+Nepal,NP,Nepali,1
+Switzerland ,CH,German,1
+Switzerland ,CH,French,2
+Switzerland ,CH,Italian,3
+France,FR;GF;PF;TF,French,1
+France,FR;GF;PF;TF,German,2
+France,FR;GF;PF;TF,Arabic,3
+Mexico,MX,Spanish,1
+Spain,ES,Spanish,1
+Russia,RU,Russian,1
+Russia,RU,Ukrainian,2
+Ukraine ,UA,Russian,2
+Ukraine ,UA,Ukrainian,1
+Belarus ,BY,Russian,1
+Poland ,PL,Polish,1
+Poland ,PL,Russian,2
+Kazakhstan,KZ,Russian,1
+Canada,CA,English,1
+Canada,CA,French,2
+US,US,English,1
+US,US,Spanish,2
+UK,UK,English,1
+Czech,CZ,Czech,1
+Czech,CZ,Slovak,2
+Czech,CZ, Polish,3
+Czech,CZ,German,4
+Czech,CZ,Ukrainian,5
+Czech,CZ,Hungarian,6
+Bangladesh,BD,Bengali,1
+Bangladesh,BD,Burmese,2
+South Korea ,KP;KR,Korean,1
+North Korea,KP;KR,Korean,1
+Portugal,PT,Portuguese,1
+Egypt,EG,Arabic,1
+Japan,JP,Japanese,1
+Italy,IT,Italian,1
+Italy,IT,English,2
+Pakistan,PK,Urdu,1
+Thai,TH,Thai,1
+Belgium,BE,Dutch,1
+Belgium,BE,French,2
+Belgium,BE,German,3
+Vietnam,VN,Vietnamese,1
+Vietnam,VN,English,2
+Vietnam,VN,French,2
+Indonesia,ID,Indonesian,2
+Saudi Arabia,SA,Arabic ,1
+Netherland,NL,Dutch,1
+Netherland,NL,French,2
+Netherland,NL,English,3
+Netherland,NL,German,4
+Finland,FI,Finnish,1
+Finland,FI,Swedish,2
+Greece,GR,Greek,1
+Greece,GR,English,2
+Malaysia,MY,Malay,1
+Malaysia,MY,English,2
+Romania ,RO,Romanian,1
+Romania ,RO,Hungarian,2
+Turkey,TR,Turkish,1
+Turkey,TR,Arabic,2
+Sweden ,SE,Swedish,1

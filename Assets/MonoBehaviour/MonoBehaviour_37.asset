@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9da570742f60b4670504bb3a639a806, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorWindowRect:
+    serializedVersion: 2
+    x: 13
+    y: 96
+    width: 245
+    height: 77
+  NextFilter: {fileID: 11400000, guid: 17a8ab8508f011540b4439557bc36667, type: 2}
+  PointType: 1
+  Material: {fileID: 2100000, guid: b1152964b8e5c134092d31f6a3f0d056, type: 2}

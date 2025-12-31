@@ -1,0 +1,27 @@
+public enum Status
+{
+	Idle = 0,
+	Intro = 1,
+	IdleWalkingLeft = 2,
+	IdleWalkingRight = 3,
+	HappyIdleWalkingRight = 4,
+	HappyIdleWalkingLeft = 5,
+	FaceDragActivity = 6,
+	TummyDragActivity = 7,
+	SkateRampActivity = 8,
+	CarActivity = 9,
+	BallonActivity = 10,
+	PianoActivity = 11,
+	WoobleToyActivity = 12,
+	BathTubActivity = 13,
+	FootBallActivity = 14,
+	CarpetActivity = 15,
+	BenchActivity = 16,
+	TableActivity = 17,
+	TrampolineActivity = 18,
+	HorseActivity = 19,
+	PlaneActivity = 20,
+	SwingActivity = 21,
+	AnimalMaskActivity = 22,
+	SlideActivity = 23
+}

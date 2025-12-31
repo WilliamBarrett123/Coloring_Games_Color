@@ -1,0 +1,745 @@
+<resources>
+  <string name="txt_more_apps">KO'PROQ ILOVALAR</string>
+  <string name="txt_holdfor">3 soniya ushlab turing</string>
+  <string name="txt_title_for_grown_ups">KATTALAR UCHUN</string>
+  <string name="txt_userguide_for_grown_ups">Kirish uchun quyidagi raqamlarni kiriting.</string>
+  <string name="txt_digit_Zero">Nol</string>
+  <string name="txt_digit_One">Bir</string>
+  <string name="txt_digit_Two">Ikki</string>
+  <string name="txt_digit_Three">Uch</string>
+  <string name="txt_digit_Four">To'rt</string>
+  <string name="txt_digit_Five">Besh</string>
+  <string name="txt_digit_Six">Olti</string>
+  <string name="txt_digit_Seven">Yetti</string>
+  <string name="txt_digit_Eight">Sakkiz</string>
+  <string name="txt_digit_Nine">To‘qqiz</string>
+  <string name="txt_stickershowcase_toys">O'YINCHALAR</string>
+  <string name="txt_stickershowcase_stickers">STIKERLAR</string>
+  <string name="txt_stickershowcase_stamps">SHTAMPLAR</string>
+  <string name="txt_stickershowcase_notoys">Hech qanday o'yinchoq yo'q</string>
+  <string name="txt_stickershowcase_nostickers">Hech qanday stiker yo'q</string>
+  <string name="txt_stickershowcase_nostamps">Hech qanday shtamp yo'q</string>
+  <string name="txt_pick_a_stamp">SHTAMP TANLANG</string>
+  <string name="txt_collectsticker">STIKER TO'PLASH</string>
+  <string name="txt_collectyourGift">SOVGANINGIZNI TO'PLASH</string>
+  <string name="text_settings">SOZLAMALAR</string>
+  <string name="text_enjoying_the_game">O'yin yoqdimi?</string>
+  <string name="txt_rateUsReview_microsoft">Iltimos, ko'rib chiqish uchun Microsoft Store saytiga tashrif buyuring</string>
+  <string name="txt_rateUsReview_amazon">Iltimos, Ko'rib chiqish uchun Amazon Appstore-ga tashrif buyuring</string>
+  <string name="txt_rateUsReview_ios">Iltimos, ko'rib chiqish uchun App Store ga tashrif buyuring</string>
+  <string name="txt_rateUsReview_google">Iltimos, ko'rib chiqish uchun Google Play Store saytiga tashrif buyuring</string>
+  <string name="txt_rateUsReview">Iltimos, ko'rib chiqish uchun Google Play Store saytiga tashrif buyuring</string>
+  <string name="text_background_music">Fon musiqa</string>
+  <string name="text_sound">Tovush</string>
+  <string name="text_learn_with">Bilan o'rganing</string>
+  <string name="text_level">Daraja ###</string>
+  <string name="text_generate_report">Hisobot yaratish</string>
+  <string name="text_view_report_card">Hisobot kartasini ko'rish</string>
+  <string name="text_visible_mode">Ko'rinadigan rejim</string>
+  <string name="text_VISIBLE_MODE">KO'RINADIGAN REJIM</string>
+  <string name="text_more_apps_button">&gt;Ko'proq ilovalarni ko'rsatish tugmasi</string>
+  <string name="text_share">Ulashish</string>
+  <string name="txt_report_card">HISOBOT KARTASI</string>
+  <string name="txt_add">QO‘SHISH</string>
+  <string name="txt_sub">AYIRISH</string>
+  <string name="txt_number">Raqam</string>
+  <string name="txt_date_time">Sana/vaqt</string>
+  <string name="txt_equation">Tenglama</string>
+  <string name="txt_mode">Rejim</string>
+  <string name="txt_retry">Qayta urinish</string>
+  <string name="txt_no_report">Hisobot yoʻq</string>
+  <string name="txt_yes">HA</string>
+  <string name="txt_no">YO'Q</string>
+  <string name="txt_delete_report">Haqiqatan ham hisobot kartasi maʼlumotlarini oʻchirib tashlamoqchimisiz?</string>
+  <string name="txt_why_free">Nega bepul va reklamasiz?</string>
+  <string name="txt_why_free_content1">Rangli o'yinlar: bo'yash kitobi, rasm, glow Draw - bu ishtiyoqdan tug'ilgan loyiha. Bizning maqsadimiz butun dunyo bo'ylab bolalarga joylashuvi yoki maktabda o'qish imkoniyatlaridan qat'i nazar, ularga ozgina qo'shimcha ta'lim imtiyozlarini berishdir.</string>
+  <string name="txt_why_free_content2">Biz bolalarning o‘rganishlarini istaymiz, shuning uchun biz Rangli o‘yinlarni uchinchi tomon reklamalari yoki ilova ichidagi xaridlarsiz to‘liq xususiyatli ilova sifatida yaratdik. Uni yuklab olish juda oson va buning uchun hech qanday pul talab etilmaydi, shunchaki teging va zavqlanishni boshlang.</string>
+  <string name="txt_why_free_content3">Ota-onalar ham yordam berish uchun o'z hissalarini qo'shishlari mumkin. Ushbu ilovani do'stlaringiz, oilangiz, bolalar bog'chalari va maktabgacha ta'lim muassasalari bilan baham ko'ring. Bu haqda Facebook yoki Twitter-da yozing. Hatto bitta eslatma ham bolaning hayotida katta o'zgarishlarga olib kelishi mumkin.</string>
+  <string name="txt_why_free_content4">Bugungi kunda bolalar uchun yaxshi, do'stona o'yinlarni topish qiyin. Biz RV AppStudios’da ota-onamiz, shuning uchun biz bu muammoni bevosita bilamiz. Maqsadimiz bolalar uchun bepul taʼlim ilovalarini yaratishda davom etish, ammo bu soʻzni tarqatishda yordamingiz kerak. Birgalikda biz o'zgarishlar qila olamiz!</string>
+  <string name="txt_why_free_content5">Bolalar ta'limiga g'amxo'rlik qilayotganingiz uchun tashakkur!  </string>
+  <string name="txt_why_free_content6">- RV AppStudios boshqaruvi</string>
+  <string name="txt_supportus_by_share">Ulashish orqali bizni qo'llab-quvvatlang</string>
+  <string name="txt_press_again_exit">Chiqish uchun yana bosing</string>
+  <string name="txt_kids">Bolalar</string>
+  <string name="txt_forparents">Ota-onalar uchun</string>
+  <string name="txt_moreapps_by_Rvapps">RV APPSTUDIOS TARAFINDAN KO'PROQ ILOVALAR</string>
+  <string name="txt_moreapps_for_kids">RV AppStudios tomonidan bolalar uchun ko'proq o'yinlar</string>
+  <string name="txt_moreapps_for_parent">RV AppStudios tomonidan ota-onalar uchun o'yinlar</string>
+  <string name="txt_Select_Languages">Tilni tanlang</string>
+  <string name="txt_Select_Language">Tilni tanlang</string>
+  <string name="txtLearnWith">### bilan ham o'rganing</string>
+  <string name="txt_why_its_free">BIZNING HIKOYA</string>
+  <string name="txt_TitleLanguage">O'zbek</string>
+  <string name="txtLanguages">Tillar</string>
+  <string name="txtOtherLanguages">Boshqa tillar</string>
+  <string name="txt_Report_a_Translation_error">Tarjima xatosi haqida xabar bering</string>
+  <string name="txt_Report_a_Translation_error_msg">Yordamingizga muhtojmiz! Ilovalarimiz bolalarga to‘g‘ri tildan foydalanishni o‘rgatishi biz uchun muhim. Agar matn va audioda xatoliklarni sezsangiz, bizga hisobot yuborish uchun quyidagi katakchadan foydalaning. Rahmat!</string>
+  <string name="txt_Report_a_Translation_error_placeholder">Xatolar haqida bu yerda xabar bering.</string>
+  <string name="txt_send">YUBORISH</string>
+  <string name="txtReadyBundle">Tez orada yuklab olish boshlanadi.</string>
+  <string name="txtDownloadingBundle">Til paketi yuklab olinmoqda.</string>
+  <string name="txtDownloadBundleError">Til paketini yuklab boʻlmadi. Keyinroq qayta urinib ko‘ring.</string>
+  <string name="txt_Welldone">JUDA QOYIL</string>
+  <string name="txt_GoodJob">YAXSHI ISH</string>
+  <string name="txt_ABC_Name">ABC Kids - Tracing &amp; Phonics</string>
+  <string name="txt_ABC_Desc">Qiziqarli fonika &amp; Kichkintoylar uchun alifbo kuzatish o'yin, maktabgacha &amp; bolalar bog'chasi bolalari!</string>
+  <string name="txt_Spell_Name">ABC Spelling - Spell &amp; Phonics</string>
+  <string name="txt_Spell_Desc">Kichkintoylar, maktabgacha va amp uchun eng yaxshi bepul imlo va fonetik o'yin; bolalar bog'chasi bolalari!</string>
+  <string name="txt_123_Name">123 Numbers - Count &amp; Tracing</string>
+  <string name="txt_123_Desc">Kichkintoylar va maktabgacha yoshdagi bolalar uchun raqamlar, hisoblash va kuzatishni o'rganishning qiziqarli bepul usuli.</string>
+  <string name="txt_Math_Name">Math Kids - Add, Subtract, Count, and Learn</string>
+  <string name="txt_Math_Desc">Maktabgacha yoshdagi bolalar uchun qo'shish, ayirish, hisoblash va matematikani o'rganishning qiziqarli bepul usuli!</string>
+  <string name="txt_Color_Name">Colors &amp; Shapes - Kids Learn Color and Shape</string>
+  <string name="txt_Color_Desc">Qiziqarli o'rganish o'yinlari orqali ranglar va shakllarni o'rgatadigan bolalar uchun bepul o'yin!</string>
+  <string name="txt_Puzzle_Name">Puzzle Kids - Animals Shapes and Jigsaw Puzzles</string>
+  <string name="txt_Puzzle_Desc">Bolalar va maktabgacha yoshdagi bolalar uchun qiziqarli, bepul va ta'lim beruvchi jumboq o'yini.</string>
+  <string name="txt_ConnectionError">Ulanish xatosi!</string>
+  <string name="txt_InstallNow">Hozir oʻrnating</string>
+  <string name="txt_PostSuccess">Xabar muvaffaqiyatli joylandi</string>
+  <string name="txtShareNow1">BOLALAR TA'LIMINI QO'LLAB-QUVVATLASH</string>
+  <string name="txtShareNow2">Iltimos, baham ko'ring va bolalar ta'limini qo'llab-quvvatlang. Ota-onalarga, o'qituvchilarga, maktablarga va notijorat tashkilotlarga ayting. Rahmat!</string>
+  <string name="txtShareNow3">Sizning sharhlaringiz va qo'llab-quvvatlashingiz bizni ko'proq bepul bolalar ilovalarini yaratishga ilhomlantiradi.</string>
+  <string name="txtShareNow4">1 milliard bolaga yordam berish maqsadimizda bizni qo'llab-quvvatlang!</string>
+  <string name="txtShareNow">Hozir ulashing</string>
+  <string name="txt_Play_now">Hozir O'yna</string>
+  <!--New WhyFree-->
+  <string name="txtWhyFreeTitle1">BEPUL TA'LIM</string>
+  <string name="txtWhyFreeDesc1">Yoshlar uchun ta'lim muhim ahamiyatga ega. Afsuski, dunyoning shaharlari, qishloqlari va chekka hududlaridagi ko'plab bolalar sifatli o'quv materiallaridan foydalanish imkoniyatiga ega emaslar. Ushbu ilova yordamida biz o'zgarishlar qilishimiz mumkin.</string>
+  <string name="txtWhyFreeTitle2">ALMASHISH</string>
+  <string name="txtWhyFreeDesc2">Texnologiyalar bizga butun dunyo bo‘ylab bolalarni qamrab olishga yordam beradi va ularga bepul ta’lim vositalaridan foydalanishni boshlash imkonini beradi. Siz ushbu ilovani boshqa ota-onalar, bolalar bog'chalari, notijorat tashkilotlari va do'stlar bilan baham ko'rish orqali yordam berishingiz mumkin. Sanoqsiz bolalarning hayotini o'zgartirish uchun bir necha soniya kifoya qiladi.</string>
+  <string name="txtWhyFreeTitle3">TA'LIM SOVG'ASI</string>
+  <string name="txtWhyFreeDesc3">Biz oʻquv ilovalar bitta sababga koʻra yaratdik: bolalarga oʻrganishga yordam berish. Biz o'zimiz ota-onamiz va bolalarga yoqadigan o'quv materiallarini topish qanchalik qiyinligini bilamiz. Bu ilova bolalarga o'rganishning quvonchini topishga yordam berish va ularga ta'lim orqali yordam berish usulidir.</string>
+  <!--Quick Facts-->
+  <string name="txtQuickFacts">Tez faktlar</string>
+  <string name="txtShareToSupport">Taʼlimni qoʻllab-quvvatlasangiz ulashing</string>
+  <string name="txt1MUsers">1 MILLION OYLIK ILOVA FOYDALANUVCHILARI VA HISOBLASH</string>
+  <string name="txtQuickFact1">25 000 000 bola hech qachon boshlang'ich maktabga bormagan.</string>
+  <string name="txtQuickFact2">Dunyo bo'ylab 131 million qiz maktabga bormaydi (2015).</string>
+  <string name="txtQuickFact3">Dunyo bo'ylab 274 million boshlang'ich maktab o'quvchilari samarali va sog'lom hayot kechirish uchun zarur bo'lgan asosiy ko'nikmalarni o'rganmaydilar.</string>
+  <string name="txtQuickFact4">Ta'lim - bu dunyoni o'zgartirish uchun ishlatishingiz mumkin bo'lgan eng kuchli qurol. - Nelson Mandela</string>
+  <string name="txtQuickFact5">3 yoshdan 5 yoshgacha bo'lgan 150 million bola maktabgacha ta'lim olish imkoniyatiga ega emas.</string>
+  <string name="txtQuickFact6">Ta'lim = cheksiz imkoniyatlarni ochish uchun kalit.</string>
+  <!--Multi Kids User-->
+  <string name="txtWelcome">Xush kelibsiz</string>
+  <string name="txtChildProfiles">Bolalar profillari</string>
+  <string name="txtBtnAdd">BOLA QO'SHISH</string>
+  <string name="txtAddHelp">Har bir farzandingiz uchun sozlamalarni saqlash uchun profil qo‘shing.</string>
+  <!--Add multiple children plus save settings for each child and view customized reports for each child.-->
+  <string name="txtAddProfileName">Bolaning ismi</string>
+  <string name="txtEnterName">Ismni kiriting...</string>
+  <string name="txtDefaultName">Bola 1</string>
+  <string name="txtMaxLimit">Maksimal 20 ta profil nomi</string>
+  <string name="txtEditProfile">Profilni tahrirlash</string>
+  <string name="txtDeleteProfile">Profilni o'chirish</string>
+  <string name="txtDeleteProfileConfirm">Haqiqatan ham ### profilini oʻchirib tashlamoqchimisiz?</string>
+  <string name="txtNo">YO'Q</string>
+  <string name="txtYes">HA</string>
+  <string name="txtNameDuplication">Bu ism allaqachon mavjud!</string>
+  <string name="txtUserChangeMsg">Foydalanuvchi muvaffaqiyatli o'zgartirildi.</string>
+  <string name="txtWrongPswrdMsg">Javob noto‘g‘ri, qayta urinib ko‘ring.</string>
+  <string name="txtShareWithParents">Ota-onalar, maktablar, bolalar bog'chasi va boshqalar bilan baham ko'ring</string>
+  <string name="txtBtnUpdate">Yangilash</string>
+  <string name="txtNew">Yangi</string>
+  <string name="txtKidsGames">Bolalar o'yinlari</string>
+  <string name="txtParentsGames">Ota-onalar o'yinlari</string>
+  <string name="txt_DownloadNow">Hozir yuklab oling</string>
+  <string name="txtShareSupport">Taʼlimni qoʻllab-quvvatlasangiz ulashing</string>
+  <string name="text_showhint">O'rganayotganda maslahatni ko'rsatish</string>
+  <string name="txtDearParents">Aziz ota-onalar,</string>
+  <string name="txtParentsInfoNote1">Jigsaw Puzzles Clash - bu oilaviy o'yin-kulgi uchun yaratilgan eng so'nggi o'yinimiz. U yuzlab bepul jumboqlarni, ikkita jigsaw rejimini, maxsus jumboq yaratishni va bitta va ko'p o'yinchi variantlarini o'z ichiga oladi.</string>
+  <string name="txtParentsInfoNote2">Biz bu yerga havola kiritmadik, chunki oʻyin Google Family roʻyxatida yoʻq. Siz uni Google Play do'konida "Jigsaw Puzzles Clash" ni qidirish orqali topishingiz mumkin.</string>
+  <string name="txtParentsInfoNote3">Biz yangi o'yin qiziqarli tajriba bo'lishiga ishonch hosil qilish uchun qo'limizdan kelganini qildik. Uni yuklab olish ham bepul, shuning uchun uni oling va zavqlaning!</string>
+  <string name="txtThanksForSupport">Qo'llab-quvvatlaganingiz uchun tashakkur!</string>
+  <string name="txtTeamName">RV AppStudios Jamoasi</string>
+  <string name="txtChangeLanguageHere_English">Change preferred language here.</string>
+  <string name="txtChangeLanguageHere_German">Spiele in deiner Sprache.</string>
+  <string name="txtChangeLanguageHere_Spanish">Juega en tu idioma.</string>
+  <string name="txtChangeLanguageHere_French">Jouez dans votre langue</string>
+  <string name="txtChangeLanguageHere_Hindi">पसंदीदा भाषा यहां से बदलें।</string>
+  <string name="txtChangeLanguageHere_Italian">Gioca nella tua lingua.</string>
+  <string name="txtChangeLanguageHere_Japanese">自分の言語でプレイ。</string>
+  <string name="txtChangeLanguageHere_Korean">모국어로 플레이.</string>
+  <string name="txtChangeLanguageHere_Marathi">पसंदीची भाषा येथून बदला.</string>
+  <string name="txtChangeLanguageHere_Punjabi">ਇੱਥੇ ਪ੍ਰਚਲਿਤ ਭਾਸ਼ਾ ਬਦਲੋ.</string>
+  <string name="txtChangeLanguageHere_Portuguese">Jogue no Seu Idioma.</string>
+  <string name="txtChangeLanguageHere_Russian">Играйте на своем языке.</string>
+  <string name="txtChangeLanguageHere_Turkish">Kendi Dilinde Oyna.</string>
+  <string name="txtPassionProjectDesc" ScaleFactor="1">Bizning bolalar ilovalari bizning #PassionProject va bizning vazifamiz reklamasiz yoki pullik devorsiz ajoyib bepul bolalar ilovalarini yaratishdir. Agar siz bizning ishimizni qo'llab-quvvatlasangiz, ilovani baham ko'rish orqali yordamingiz uchun juda minnatdormiz!</string>
+  <string name="txtPassionProjectHeader" ScaleFactor="1">Missiyamiz</string>
+  <string name="txtPassionProjectShare" ScaleFactor="1">Taʼlimni qoʻllab-quvvatlasangiz ulashing</string>
+  <string name="txtPassionProjectFBShare" ScaleFactor="1">Menga RV AppStudios tomonidan #ColoringGames yoqadi, ular bepul bolalar ilovalarini yaratadilar va bu bolalarga ajoyib bepul ilovalar yaratish orqali bolalarga yordam berish uchun #PassionProject!</string>
+  <string name="txtPassionProjectTWShare" ScaleFactor="1">#ranglarni o'rgatish yoki o'rganishning yangi usuli !!! Bolalarga yoqdi!</string>
+  <string name="txtPassionProjectWhatsAppShare" ScaleFactor="1">Menga bolalarga ranglarni o'rgatish uchun #PassionProject yoqadi! Uchinchi tomon reklamalaridan bepul va ilova ichidagi xaridlar mavjud emas.</string>
+  <string name="txtPassionProjectEmailSubject" ScaleFactor="1">Bolalar uchun bepul o'yin - sizga yoqadi deb o'yladim! </string>
+  <string name="txtPassionProjectEmailDesc" ScaleFactor="1">
+Rang berish o'yinlari - bu bolalarga ranglar, rasm chizish va chizishni o'rganishga yordam beradigan qiziqarli va bepul o'yin.
+
+Eng muhimi, Coloring Games - bu #PassionProject va ilova ichidagi xaridlar va uchinchi tomon reklamalaridan xoli. Kichkintoylar va kattalar birgalikda dam olishlari mumkin.
+
+Hozir yuklab oling va sarguzashtni boshlang!
+Play Store:
+iTunes:
+  </string>
+  <string name="txtPassionProjectNormalShare" ScaleFactor="1">Menga #ColoringGames yoqadi, bu bolalar uchun ranglar, rasm chizish va chizishni o‘rganish uchun #PassionProject.</string>
+  <!--Initial Help - START-->
+  <string name="txtInitHelpChangeLangTitle">Tilni o'zgartirish</string>
+  <string name="txtInitHelpChangeLangDesc">Oʻrganish vaqtida foydalanish uchun ### xil displey tillaridan tanlang.</string>
+  <string name="txtInitHelpOurMissionTitle">Bizning missiyamiz</string>
+  <string name="txtInitHelpOurMissionDesc">Bolalar ilovalarini yaratish bizning #PassionProject va bizning vazifamiz reklamasiz va ilova ichidagi xaridlarsiz bepul taʼlim dasturlarini yaratishdir.</string>
+  <string name="txtInitHelpCustomSettingTitle">Sozlamalarni sozlang</string>
+  <string name="txtInitHelpCustomSettingDesc">Mumkin bo'lgan eng yaxshi ta'lim tajribasini taqdim etish uchun sozlamalaringizni shaxsiylashtiring.</string>
+  <string name="txtInitMoreHelpTitle">Bilasizmi?</string>
+  <string name="txtInitMoreHelpDesc">Bizda bolalar uchun boshqa bepul o'quv dasturlari mavjud! Ularning barchasi BEPUL, hech qanday reklama va xaridlarsiz.</string>
+  <!--Initial Help - END-->
+  <string name="txt_connection_lost">Ulanish uzildi</string>
+  <string name="txt_connectionlost_detail">Internetga ulanishda muammo yuz berdi. Tarmoq sozlamalaringizni tekshiring.</string>
+  <string name="txtNote">Eslatma</string>
+  <string name="txtBtnOK">OK</string>
+  <string name="txtSelectLanguage">TIL TANLASH</string>
+  <string name="txtSelectLanguageInfo">Siz ### yoki English tilida o'rganishni xohlaysizmi?</string>
+  <string name="txtShowIntroAtStart">Boshida belgilar kirishini ko'rsatish</string>
+  <string name="txtLanguage">Til</string>
+  <string name="txtEnglish_EN">English</string>
+  <string name="txtGerman_DE">Deutsch (German)</string>
+  <string name="txtSpanish_ES">Español (Spanish)</string>
+  <string name="txtFrench_FR">Français (French)</string>
+  <string name="txtHindi_HI">िहꀢदी (Hindi)</string>
+  <string name="txtItalian_IT">Italiano (Italian)</string>
+  <string name="txtJapanese_JA">日本語 (Japanese)</string>
+  <string name="txtKorean_KO">한국어 (Korean)</string>
+  <string name="txtMarathi_MR">मराठी (Marathi)</string>
+  <string name="txtPanjabi_PA">ਪੰਜਾਬੀ (Punjabi)</string>
+  <string name="txtPortuguese_PT">Português (Portuguese)</string>
+  <string name="txtRussian_RU">Русский (Russian)</string>
+  <string name="txtTurkish_TR">Türkçe (Turkish)</string>
+  <string name="txt_Lang_AR">العربية (Arabic)</string>
+  <string name="txt_Lang_BG">български (Bulgarian)</string>
+  <string name="txt_Lang_CA">català (Catalan)</string>
+  <string name="txt_Lang_HR">hrvatski (Croatian)</string>
+  <string name="txt_Lang_FIL">Filipino (Pilipinas)</string>
+  <string name="txt_Lang_HU">magyar (Hungarian)</string>
+  <string name="txt_Lang_LT">lietuvių kalba (Lithuanian)</string>
+  <string name="txt_Lang_NE">नेपाली (Nepali)</string>
+  <string name="txt_Lang_FA">فارسی (Persian)</string>
+  <string name="txt_Lang_SR">српски (Serbian)</string>
+  <string name="txt_Lang_SK">slovenčina (Slovak)</string>
+  <string name="txt_Lang_SW">Kiswahili (Swahili)</string>
+  <string name="txt_Lang_UK">Українська (Ukrainian)</string>
+  <string name="txt_Lang_BHO">भोजपुरी (Bhojpuri)</string>
+  <string name="txt_Lang_EU">Euskara (Basque)</string>
+  <string name="txt_Lang_ET">eesti keel (Estonian)</string>
+  <string name="txt_Lang_LV">latviešu valoda (Latvian)</string>
+  <string name="txt_Lang_SL">slovenščina (Slovenian)</string>
+  <string name="txt_Lang_PA">ਪੰਜਾਬੀ (Punjabi)</string>
+  <string name="txt_downloadfromsetting_detail">Bizda bolalarni tarbiyalash uchun boshqa ilovalar ham bor! Ular BEPUL va reklamasiz.</string>
+  <string name="txt_free">BEPUL</string>
+  <string name="txtSettingsButton">SOZLAMALAR</string>
+  <string name="txtInitHelpChangeLangMainTitle" ScaleFactor="1">Avval yordam qoʻllanmasini toʻldiring</string>
+  <string name="txtInitOurStoryDesc" ScaleFactor="1">Bizning vazifamiz bolalar uchun qiziqarli ta'lim dasturlarini dunyoning barcha burchaklaridagi bolalar uchun BEPUL qilishdir.</string>
+  <string name="txtInitOurStoryDescTitle" ScaleFactor="1">Bizning hikoyamizni ko'ring</string>
+  <string name="txtloading" ScaleFactor="1">Yuklanmoqda...</string>
+  <string name="txtOurStory_subject" ScaleFactor="1">Bolalar ta'limini qo'llab-quvvatlash</string>
+  <string name="txtOurStory_message" ScaleFactor="1">RV AppStudios #PassionProject sifatida Bepul Bolalar Ilovalarini yaratish orqali #kids taʼlimini qoʻllab-quvvatlaydi! O'zlarining Ajoyib hikoyasini baham ko'rish orqali o'z burchimni bajaraman, ular hozirda oyiga 14 milliondan ortiq yuklab olishlari va farq qilmoqda. [www.rvappstudios.com]</string>
+  <string name="txt_gamename" ScaleFactor="1">Coloring Games: Coloring Book, Painting, Glow Draw</string>
+  <string name="txt_gamenameiOS" ScaleFactor="1">Coloring Games: Painting, Glow</string>
+  <string name="title_quitConfirm" ScaleFactor="1">O'YINNI TARK?</string>
+  <string name="msg_quitConfirm" ScaleFactor="1">Haqiqatan ham ketmoqchimisiz?</string>
+  <string name="txtBtnBack" ScaleFactor="1">ORQA</string>
+  <string name="txtBtnSelect" ScaleFactor="1">TANLANG</string>
+  <string name="txtBtnDelete" ScaleFactor="1">OʻCHIRISH</string>
+  <string name="txtBtnNavigate" ScaleFactor="1">NAVIGATSIYA</string>
+  <string name="txtBtnTab" ScaleFactor="1">TAB</string>
+  <string name="txtPressKeyToContinue" ScaleFactor="1">Davom etish uchun istalgan tugmani bosing...</string>
+  <string name="txtResolutionError" ScaleFactor="1">Ekran o'lchamlari ushbu o'yin uchun minimal talablardan kichikroq.</string>
+  <string name="txtSupportUsByReview" ScaleFactor="1">Ilovani ko'rib chiqish orqali bizni qo'llab-quvvatlang.</string>
+  <string name="txtRateUsBtn" ScaleFactor="1">Bizni Baholang</string>
+  <string name="txtLaterBtn" ScaleFactor="1">keyinroq</string>
+  <string name="txtHavingFun" ScaleFactor="1">Mazza qilish?</string>
+  <string name="txtEnjoyingTheApp" ScaleFactor="1">Ilova sizga yoqdimi?</string>
+  <string name="txtSupportKidsEdu" ScaleFactor="1">Ilovani ko'rib chiqish orqali bolalar ta'limini qo'llab-quvvatlang!</string>
+  <string name="txtWatchInspirVideo" ScaleFactor="1">BEPUL bolalar ilovasi ortida Inspiration ni tomosha qiling!</string>
+  <string name="txtWhyFreeSmall" ScaleFactor="1">Nega bepul va reklamasiz?</string>
+  <string name="txtComingSoonCap" ScaleFactor="1">TEZ KUNLARDA</string>
+  <string name="txt_shopConfirmTitle">TASDIQ QILING</string>
+  <string name="txt_shopConfirmDetail">Xarid qilishni davom ettirish uchun siz tashqi veb-saytga yoʻnaltirilasiz. Chiqib ketmoqchimisiz?</string>
+  <string name="txtEarlyAccess" ScaleFactor="1">EARLY ACCESS</string>
+  <string name="txtShopOnAmazon" ScaleFactor="1">AMAZONDA SOTISH</string>
+  <string name="txtShopOnTspring" ScaleFactor="1">TEESPRINGDA HAQIDA</string>
+  <string name="txtWiderSelection" ScaleFactor="1">Kengroq tanlov, butun dunyo bo'ylab jo'natiladi</string>
+  <string name="txtFollowUs" ScaleFactor="1">Ortimizdan yuring :</string>
+  <string name="txtTearmAndCondition" ScaleFactor="1">*Shartlar va shartlar amal qiladi..</string>
+  <string name="txtGiveAwayInsta" ScaleFactor="1">Instagram obunachilari uchun sovg'a*</string>
+  <string name="txtGiveAwayInsta_1" ScaleFactor="1">Farzandingizni ilova yordamida belgilang
+  Instagramda qayta joylashimiz mumkin</string>
+  <!-- New Rate US Start -->
+  <string name="txtTellUs" ScaleFactor="1">O'yin haqida fikringizni ayting?</string>
+  <string name="txtHowIsGame" ScaleFactor="1">O'yin qanday?</string>
+  <string name="txtVeryBad" ScaleFactor="1">YOMON</string>
+  <string name="txtVeryGood" ScaleFactor="1">YAXSHI</string>
+  <string name="txtReviewAndSupport" ScaleFactor="1">Ha, ko'rib chiqish &amp; bizni qo'llab quvvatlang</string>
+  <string name="txtReviewAndSupportDetail" ScaleFactor="1">Ilovani Play Store do'konida ko'rib chiqishga qarshimisiz?
+  Bu boshqa ota-onaga ilova haqida bilib olishga yordam beradi.</string>
+  <string name="txtVisitGoogeStore" ScaleFactor="1">Iltimos, ko'rib chiqish uchun Google Play Store saytiga tashrif buyuring</string>
+  <string name="txtEnjoyGame" ScaleFactor="1">O'yinni yoqtirasizmi?</string>
+  <string name="txtThanksForFeedBack" ScaleFactor="1">Fikr-mulohaza uchun rahmat</string>
+  <!-- New Rate US END -->
+  <string name="txtReviewAndSupportDetail_microsoft" ScaleFactor="1">Microsoft Store-da ilovani ko'rib chiqishga qarshimisiz?
+  Bu boshqa ota-onaga ilova haqida bilib olishga yordam beradi.</string>
+  <string name="txtReviewAndSupportDetail_amazon" ScaleFactor="1">Amazon Appstore'da ilovani ko'rib chiqishga qarshimisiz?
+  Bu boshqa ota-onaga ilova haqida bilib olishga yordam beradi.</string>
+  <string name="txtReviewAndSupportDetail_ios" ScaleFactor="1">Ilovani App Store do'konida ko'rib chiqishga qarshimisiz?
+  Bu boshqa ota-onaga ilova haqida bilib olishga yordam beradi.</string>
+  <!-- MODE NAME -->
+  <string name="txt_taptofill" ScaleFactor="1">Qiziqarli Paint</string>
+  <string name="txt_fillcolors" ScaleFactor="1">Rangli to'ldirish</string>
+  <string name="txt_blanksheet" ScaleFactor="1">Chizma</string>
+  <string name="txt_glowmode" ScaleFactor="1">Yorqin qalam</string>
+  <string name="txt_colorbynumber" ScaleFactor="1">Raqamlarni bo'yash</string>
+  <string name="txt_waterwow" ScaleFactor="1">Suv san'ati</string>
+  <!-- ** -->
+  <string name="txt_selectpicture" ScaleFactor="1">Rasmni tanlang</string>
+  <string name="txt_artgallery" ScaleFactor="1">San'at Galereyasi</string>
+  <string name="txt_myartgallery" ScaleFactor="1">Mening san'at galereyam</string>
+  <string name="txt_print" ScaleFactor="1">Chop</string>
+  <string name="txt_comingsoon" ScaleFactor="1">Tez kunlarda</string>
+  <string name="text_clearartgallery" ScaleFactor="1">San'at galereyasini tozalang</string>
+  <string name="txt_delete_gallery" ScaleFactor="1">Haqiqatan ham sanʼat galereyasini tozalamoqchimisiz?</string>
+  <string name="text_paintoutsideborder" ScaleFactor="1">Chegaradan tashqarida bo'yashga ruxsat bering</string>
+  <string name="txt_deletepicture" ScaleFactor="1">Rasmni o'chirish</string>
+  <string name="txt_suredelete" ScaleFactor="1">Rasmni o'chirishga ishonchingiz komilmi?</string>
+  <string name="txt_deletepicture1" ScaleFactor="1">Rasmlarni o'chirish</string>
+  <string name="txt_suredelete1" ScaleFactor="1">Barcha rasmlarni o'chirishga ishonchingiz komilmi?</string>
+  <string name="txt_delete" ScaleFactor="1">Oʻchirish</string>
+  <string name="txt_selectall" ScaleFactor="1">Hammasini tanlang</string>
+  <string name="txt_selectimagetodelete" ScaleFactor="1">O'chirish uchun rasmlarni tanlang</string>
+  <string name="txt_selectdrawing" ScaleFactor="1">Chizma-ni tanlang</string>
+  <string name="txt_newsheet" ScaleFactor="1">Yangi varaq</string>
+  <string name="txt_resetimage" ScaleFactor="1">Rasmni qayta tiklashni xohlaysizmi?</string>
+  <string name="txt_reset" ScaleFactor="1">Asl holatini tiklash</string>
+  <string name="title_selectLanguage">Tilni tanlang</string>
+  <string name="txtThanksForFeedBack" ScaleFactor="1">Tarjima haqida fikr-mulohaza</string>
+  <string name="txt_TranslationFeedbackInfo">Tarjima xatosi bormi? Iltimos, maxfiy ma'lumotlarni baham ko'rmang. Savollaringiz bormi? Yordam yoki qo'llab-quvvatlashga harakat qiling.</string>
+  <string name="txtThanksForFeedBack" ScaleFactor="1">Fikr-mulohaza uchun rahmat!</string>
+  <string name="txtShareBottomScroll">BIZNING BOSHQA O'YINLARIMIZNI KO'RING. BIZNI BOSHQA OTA-ONALAR BILAN BULAMISH ORQALI QO‘LLAB QUVVATLASHING. ENG SOʻNGI YANGILANISHLAR UCHUN INSTAGRAM @rvappstudios SAHIDDA KUZATIB BOʻLING.</string>
+  <string name="txtNewGame" ScaleFactor="1">YANGI O'YIN</string>
+  <string name="txtContinue">Davom eting</string>
+  <string name="txtinspirationbehind">Bolalar ilovalari orqasida ilhom</string>
+  <string name="txtWorksheetAndColoringPages">Ish varaqlari &amp; Rangli sahifalar</string>
+  <string name="txtTapToGetWorkAndColoring">Bepul amaliy ish varaqlarini yuklab oling va chop eting.</string>
+  <string name="txtPrintableWorksheet">Chop etish mumkin bo'lgan ish varaqlari</string>
+  <string name="txtGreatWayTolearn">O'rganish va mashq qilishning ajoyib usuli</string>
+  <!-- New Settings -->
+  <!--Home with Vs Audio-->
+  <string name="txt_menuoption_home">Bosh sahifa</string>
+  <string name="txt_menuoption_settings">Sozlamalar</string>
+  <string name="txt_menuoption_shop">Do'kon</string>
+  <string name="txt_menuoption_kidsapps">Bolalar uchun ilovalar</string>
+  <string name="txt_menuoption_parentapps">Ota-onalar ilovasi</string>
+  <string name="txt_menuoption_worksheets">Ish varaqlari</string>
+  <string name="txt_messagefromdave">XABAR</string>
+  <string name="txt_messagefromdave1">Dave</string>
+  <string name="txt_getfeaturedon">FOYDALANISH</string>
+  <string name="txt_tagus1">@rvappstudios</string>
+  <string name="txt_tagus">va hikoyalarimizning bir qismi bo'ling</string>
+  <string name="txt_heading_printables">CHOP ETILADIGAN</string>
+  <string name="txt_watchinspirationbehind">Bolalar ilovalari ortidagi ilhomni tomosha qiling!</string>
+  <string name="txt_supportandrate">Qo'llab-quvvatlash va baholash ilovasi</string>
+  <string name="txt_followusandhelp">BIZNI KUZATIB BO'LING VA SO'Z YOQISHGA YORDAM BERING</string>
+  <string name="txt_founderof">(RV AppStudios asoschisi)</string>
+  <string name="txt_getfeatured">Instagramda ko'rsatilsin</string>
+  <string name="txt_takeaphoto-videoof">Ilovamizdan foydalangan holda yoki sertifikat olayotgan farzandingizning suratini/videosini oling.</string>
+  <string name="txt_sharetagusonInstagram">Ulashish &amp; Bizni Instagram @rvappstudios sahifasida belgilab qo'ying va ko'rsatilish imkoniyatiga ega bo'ling.</string>
+  <string name="txt_watchkidsrhymes">Bolalar qofiyalarini tomosha qiling &amp; O'quv videolar</string>
+  <string name="txt_appsforkidsby">RV AppStudios tomonidan bolalar uchun ilovalar</string>
+  <string name="txt_appsforparentsby">RV AppStudios tomonidan ota-onalar uchun ilovalar</string>
+  <string name="txt_worksheets">ISH VARAQLARI</string>
+  <string name="txt_coloringpage">BO'YIB OLISH SAHIFASI</string>
+  <string name="txt_downloadmoreworksheet">Bizning Pinterest sahifamizdan ko'proq ish varag'ini yuklab oling</string>
+  <string name="txt_FollowUs">IJTIMOIY TARMOQLARDA BIZNI KUZATIB BO'LING</string>
+  <string name="txt_FollowUsDesc">Instagram va Pinterest sahifamizni tekshiring</string>
+  <string name="txtOurStorySettings">Har oyda 30 000 000 dan ortiq bolalar bizning ta’lim dasturlarimizdan foydalanadi, biz bolalar uchun ta’lim ilovalarini ishlab chiqaruvchi dunyodagi eng yirik ishlab chiqaruvchilardan biriga aylandik. Va biz buni butunlay BEPUL qilishda davom etamiz.
+
+Nega? — Ota-ona bo‘lganimda, qizim ulg‘ayishi uchun eng yaxshi ta’lim va eng yaxshi imkoniyatlarga ega bo‘lishi uchun hamma narsani qilishimni bilardim. O'ylaymanki, ko'plab ota-onalar farzandlariga o'zlariga qaraganda ko'proq imkoniyatlar yoki yaxshiroq ta'lim berishni xohlashadi.
+
+Ammo hamma ota-onalarning ham farzandlariga uy vazifasini bajarishda yordam berishga vaqtlari ham, imkoniyati ham yo‘q. Men o'z qizim uchun eng yaxshisini xohlaganimdek, butun dunyo bo'ylab o'n millionlab bolalar hatto asosiy ta'lim olish yoki o'qish va yozishni o'rganish uchun bir xil imkoniyatga ega bo'lmasligini adolatsizlik deb bildim.
+
+Ilova ishlab chiqaruvchisi sifatida menda bu borada biror narsa qilish imkoniyati borligini angladim. — Foyda olish uchun emas, balki dunyoning turli burchaklaridan kelgan bolalarga sanoq, imlo va matematika kabi muhim ko'nikmalarni qiziqarli tarzda o'rganishni erta boshlash (da) berish.
+
+Shunday qilib, men RV AppStudios’ning bolalar uchun ta’lim dasturlari bo‘limini ishga tushirdim, maqsadda bolalar o‘yin o‘ynash orqali ijodkorlik, xotira va mantiqiy fikrlashni rivojlantirishga yordam beradigan BEPUL ilovalarni ishlab chiqarish.
+
+Bunga erishish uchun ilovalar va oʻyinlarni bolalar uchun xavfsiz saqlashimiz kerak edi. Shuning uchun men boshqa ilovalarni ishlab chiqish biznesimizdan tushgan foydani HECH QILMASIZ va ilova ichidagi xaridlarsiz 100% BEPUL bolalar ilovalarini yaratishga investitsiya qilishga qaror qildim. — Bu ilovalardan faqat bolalar foyda olishlari kerak.
+
+Bizning ishtiyoqimiz bolalarning maktabgacha ta'lim dasturlari orqali o'z jamoalarida o'zgarishlarning kelajakdagi etakchilariga aylanishlarini ko'rishdir. Va biz buni amalga oshirish uchun ehtirosimizni o'zimiz moliyalaymiz!</string>
+  <string name="txtPrintableSmall">Chop etiladigan</string>
+  <string name="txtWatchUsYouTube">Bizni YouTubeda tomosha qiling</string>
+  <string name="txtOurStorySettingsNew">Bizning Hikoya</string>
+  <string name="txtRateApp">Ilovani baholang</string>
+  <string name="txtSubscribeYT">YouTube-da obuna bo'ling</string>
+  <string name="txtCheckYTVideo"><![CDATA[<color=#000000>Visit</color><color=#E70000> <size=30> @RVAppStudios </size></color><color=#000000>for educational videos.</color>]]></string>
+  <string name="txtWatchNowBtn">Hozir koʻring</string>
+  <string name="txtContinueBtn">Davom eting</string>
+  <string name="txtYouTube">YouTube</string>
+  <string name="txtYT_Banner"><![CDATA[Nursery Rhymes & Kids Songs, Watch Us on<color=#E70000> YouTube!</color>]]></string>
+  <string name="txt_DownloadNowCap">HOZIR YUKLAB OLMOQ</string>
+  <string name="txt_Play_nowCap">HOZIR O'YNA</string>
+  <string name="txt_ConnectionErrorMsg1">Internet aloqasi yo'q.</string>
+  <string name="txt_ConnectionErrorMsg2">Iltimos keyinroq qayta urinib ko'ring.</string>
+  <string name="txt_kidscaps">BOLALAR</string>
+  <string name="txt_rvappstudiosYT">RV AppStudios endi YouTube'da</string>
+  <!-- <string name="txt_textrhymesYT"><![CDATA[Educational Songs &amp; Nursery Rhymes on<color=#FF0000> YouTube</color>]]></string> -->
+  <!-- YouTube NEW - END -->
+  <string name="txtChangeLanguageHere">Bu yerda afzal tilni o'zgartiring.</string>
+  <!-- YouTube NEW - START -->
+  <string name="txt_bus">WHEELS ON THE BUS</string>
+  <string name="txt_abc">LEARN ABC LETTERS</string>
+  <string name="txt_123">LEARN 123 NUMBERS</string>
+  <string name="txt_bingo">BINGO SONG</string>
+  <string name="txt_twinkle">TWINKLE TWINKLE</string>
+  <string name="txt_spider">ITSY BITSY SPIDER</string>
+  <string name="txt_kidscaps">BOLALAR</string>
+  <string name="txt_rvappstudiosYT">RV AppStudios endi YouTube'da</string>
+  <!-- YouTube NEW - END -->
+  <string name="txt_Bonza" ScaleFactor="1">Jigsaw Puzzles Blocks</string>
+  <string name="Block_Puzzle" ScaleFactor="1">Blocks: Block Puzzle Games</string>
+  <string name="Bubble_Pop_Kids" ScaleFactor="1">Bubble Pop: Bubble Shooter</string>
+  <string name="Kids_Games" ScaleFactor="1">Kids Games: For Toddlers 3-5</string>
+  <string name="txt_skip">Oʻtkazib yuborish</string>
+  <string name="txt_wait">Kutmoq</string>
+  <string name="txt_langdownloaded">Yuklab olingan til</string>
+  <string name="txtInternetIssue">Sekin Internetga ulanish</string>
+  <string name="title_IndianLanguages">HIND TILILARI</string>
+  <string name="title_OtherLanguages">BOSHQA TILLAR</string>
+  <string name="txt_ContinueIn">Davom etish ###</string>
+  <string name="txt_EnglishWord">English</string>
+  <string name="txt_OurKidsGames">BIZNING BOLALAR O'YINLARIMIZ</string>
+  <string name="txt_SuggestedLanguages">TAVSIYA ETILGAN TILLAR</string>
+  <string name="txt_VisitOurChannel">KANALIMIZGA TASHRIF BO'LING</string>
+  <string name="txt_followusandshare">BIZNI KUZATIB VA BIZNI ULOSING</string>
+  <string name="txt_OurImpact">BIZNING TA'SIRIMIZ</string>
+  <string name="txt_OurImpactDesc">RV AppStudios &lt;color=#EB0000&gt;14,000,000&lt;/color&gt; bepul bolalar ilovalarimiz bilan har oy bolalar.</string>
+  <string name="txt_KidsApp">KIDS ILOVA</string>
+  <string name="txt_Countries">MAMLAKATLAR</string>
+  <string name="txt_NoOfKidsUseApp">ILOVALARIMIZDAN 175 000 000 BOLA FOYDALANADI</string>
+  <string name="txt_Hello">Salom</string>
+  <string name="txt_SettingDesc">Siz o'yin sozlamalarini sozlashingiz mumkin</string>
+  <string name="txt_RvAppStudios">RV AppStudios</string>
+  <string name="txt_LucasAndFriends">Lucas &amp; Friends</string>
+  <string name="txt_AllGamesAreFree">(Barcha o'yinlar bepul va reklamasiz)</string>
+  <string name="txt_HideButtons">Tugmalarni yashirish</string>
+  <string name="txt_HideButtonsFromMenu">Asosiy menyudan tugmalarni yashirish</string>
+  <string name="txt_SelectParentGate">Sozlamani qulfdan chiqarish uchun Options-ni tanlang</string>
+  <string name="txt_VisibleMDstng">Ko‘rsatish uchun rejimlarni tanlang</string>
+  <string ScaleFactor="1" name="txt_MessageForKidsTitle">Message for Kids</string>
+  <string ScaleFactor="1" name="txt_MessageForKids">Everyone has a special skill they can do better than anyone. For me it's creating apps, but you might be a great teacher, doctor, athlete, or artist. In the same way I'm sharing what I love for free, I hope you someday decide to do the same. Use your special skill and give back to those around you. Even if it's something simple, you'll find this act makes you feel good inside, and it spreads joy and inspiration to everyone. Just think of the impact we can make together!</string>
+  <!-- RATE US TEXT -->
+  <string name="txt_rateThanks">Sevgi va qo'llab-quvvatlash uchun rahmat. Biz ham sizni yaxshi ko'ramiz!</string>
+  <string name="txt_rateFeedback">Rahmat, fikringizni eshitishni istardik. Iltimos, fikr-mulohazalaringizni bildiring.</string>
+  <string name="txt_rateLetUsKnow">Farzandingiz ilovamizdan qanday zavq olishini bizga xabar bering.</string>
+  <string name="txt_rateHappySad">Ilovadan mamnunmisiz?</string>
+  <string name="txt_rateHappy">BAXTLI</string>
+  <string name="txt_rateSad">SAD</string>
+  <string name="txtRateDesc1">Ilovani Play Store-da ko'rib chiqishga qarshimisiz? Bu boshqa ota-onalarga ilova haqida bilib olishga yordam beradi.</string>
+  <string name="txtVeryBadCap">JUDA YOMON</string>
+  <string name="txtGoodCap">YAXSHI</string>
+  <string name="txtRateAppBtn">Bizni Baholang</string>
+  <string name="txtRateHdr">BIZNI BAHOLANG</string>
+  <string name="english_name">English</string>
+  <string name="UseOurApps">Bolalar har oy bizning ta'lim dasturlarimizdan foydalanadilar.</string>
+  <string name="Lucas_Friends" ScaleFactor="1">Lucas &amp; Friends RV Appstudios tomonidan YouTube'da</string>
+  <string name="FindOurApp" ScaleFactor="1">Ilovalarimizni topish uchun RV Appstudios-dan qidiring</string>
+  <string name="Sendfeedback" ScaleFactor="1">Fikr-mulohaza yuboring</string>
+  <!-- START - NO NEED LOCALIZATION -->
+  <string name="txt_EN">English</string>
+  <string name="txt_HI">हिन्दी</string>
+  <string name="txt_MR">मराठी</string>
+  <string name="txt_ES">Español</string>
+  <string name="txt_FR">Français</string>
+  <string name="txt_DE">Deutsch</string>
+  <string name="txt_PT">Português</string>
+  <string name="txt_RU">русски</string>
+  <string name="txt_FBShareTextTitle">Coloring Games</string>
+  <string name="txt_FBShareText">Painting and coloring app designed for kids, completely free to enjoy! A fun way to keep your toddler entertained for hours! Download now! </string>
+  <string name="txt_WhatsappShareText">Free coloring book app for children to paint and draw in. Free from third party ads, and there are no in-app purchases. </string>
+  <string name="txt_TwitterShareText">Fun and free color &amp; paint app for kids, #toddlers, and families. Download now.</string>
+  <string name="txt_GmailSubject">Free game for kids – thought you would like it!</string>
+  <string name="txt_GmailShareText_1">Coloring Games is a fun and free color &amp; paint app for kids, toddlers, and families.</string>
+  <string name="txt_GmailShareText_2">Best of all, Coloring Games is full-featured and free from in-app purchases and third-party advertisements. Toddlers and adults can enjoy together without interruption.</string>
+  <string name="txt_GmailShareText_3">Download now and let the learning adventure begin </string>
+  <string name="txt_GeneralShareText">Coloring Games designed for kids, completely free to enjoy! A fun way to keep your toddler entertained for hours! Download now </string>
+  <string name="txtPassionProjectMessengerShare" ScaleFactor="1">I love #ColoringGames by RV AppStudios, turning colors into a game by creating #PassionProject for kids.</string>
+  <string name="txtOurStory_message_Amazon" ScaleFactor="1">RV AppStudios supports #kids education by creating Free Kids Apps as a #PassionProject![www.rvappstudios.com]</string>
+  <string name="123_Numbers" ScaleFactor="1">123 Numbers</string>
+  <string name="ABC_Kids" ScaleFactor="1">ABC Kids</string>
+  <string name="ABC_Spelling" ScaleFactor="1">ABC Spelling</string>
+  <string name="Baby_Games" ScaleFactor="1">Baby Games</string>
+  <string name="Colors_Shapes" ScaleFactor="1">Colors &amp; Shapes</string>
+  <string name="Math_Kids" ScaleFactor="1">Math Kids</string>
+  <string name="Multiplication_Kids" ScaleFactor="1">Multiplication Kids</string>
+  <string name="Puzzle_Kids" ScaleFactor="1">Puzzle Kids</string>
+  <string name="Coloring_Games" ScaleFactor="1">Coloring Games</string>
+  <string name="Sight_Words" ScaleFactor="1">Sight Words</string>
+  <string name="Math_Games" ScaleFactor="1">Math Games</string>
+  <string name="Number_Kids" ScaleFactor="1">Number Kids</string>
+  <string name="Drawing_Games" ScaleFactor="1">Drawing Games</string>
+  <string name="Word_Search" ScaleFactor="1">Word Search</string>
+  <string name="Jigsaw_Puzzles_Clash" ScaleFactor="1">Jigsaw Puzzles</string>
+  <string name="Balloon_Paradise" ScaleFactor="1">Balloon Paradise</string>
+  <string name="Christmas_Cookie" ScaleFactor="1">Christmas Cookie</string>
+  <string name="Fruit_Cube_Blast" ScaleFactor="1">Fruit Cube Blast</string>
+  <string name="Gummy_Paradise" ScaleFactor="1">Gummy Paradise</string>
+  <string name="Ice_Cream_Paradise" ScaleFactor="1">Ice Cream Paradise</string>
+  <string name="Pastry_Pop_Blast" ScaleFactor="1">Pastry Pop Blast</string>
+  <string name="Find_The_Differences" ScaleFactor="1">Find The Differences</string>
+  <string name="4_Pics_1_Word" ScaleFactor="1">Pics - Guess the word</string>
+  <string name="2_Pics_1_Word" ScaleFactor="1">Word Pics - Word Games</string>
+  <string name="Cake_Blast" ScaleFactor="1">Cake Blast</string>
+  <string name="Jewel_Gem" ScaleFactor="1">Jewel Gem</string>
+  <string name="Jigsaw_Puzzles_Hexa" ScaleFactor="1">Jigsaw Puzzles Hexa</string>
+  <string name="Odd_One" ScaleFactor="1">Find The Difference</string>
+  <string name="Color_Hexa" ScaleFactor="1">Block Puzzle</string>
+  <string name="txtOurGoal">1. Our Goal</string>
+  <string name="txtFindingPurpose">2. Finding Our Purpose</string>
+  <string name="txtPayForward">3. Pay It Forward</string>
+  <string name="txtNoDonation">4. No Donations</string>
+  <string name="txtImpactStatement">5. Impact Statements</string>
+  <string name="txtSupportDevel">6. Supporting Kid's Developers</string>
+  <string name="txt_EnglishWithEng">English</string>
+  <string name="txt_FrenchWithEng">français (French)</string>
+  <string name="txt_GermanyWithEng">Deutsch (German)</string>
+  <string name="txt_PortugueseWithEng">Português (Portuguese)</string>
+  <string name="txt_RussianWithEng">Русский (Russian)</string>
+  <string name="txt_SpanishWithEng">español (Spanish)</string>
+  <!-- YouTube NEW - START -->
+  <string name="txt_bus">WHEELS ON THE BUS</string>
+  <string name="txt_abc">LEARN ABC LETTERS</string>
+  <string name="txt_123">LEARN 123 NUMBERS</string>
+  <string name="txt_bingo">BINGO SONG</string>
+  <string name="txt_twinkle">TWINKLE TWINKLE</string>
+  <string name="txt_spider">ITSY BITSY SPIDER</string>
+  <string name="txt_Lang_EN">English</string>
+  <string name="txt_Lang_FR">Français (French)</string>
+  <string name="txt_Lang_PT">Português (Portuguese)</string>
+  <string name="txt_Lang_ES">Español (Spanish)</string>
+  <string name="txt_Lang_RU">Русский (Russian)</string>
+  <string name="txt_Lang_NL">Nɛðərləndz (Dutch)</string>
+  <string name="txt_Lang_IT">Italiano (Italian)</string>
+  <string name="txt_Lang_DE">Deutsch (German)</string>
+  <string name="txt_Lang_ZHSI">简体中文 (Chinese Simplified)</string>
+  <string name="txt_Lang_ZHTR">繁體中文 (Chinese Traditional)</string>
+  <string name="txt_Lang_HI">िहꀢदी (Hindi)</string>
+  <string name="txt_Lang_MR">मराठी (Marathi)</string>
+  <string name="txt_Lang_JA">日本語 (Japanese)</string>
+  <string name="txt_Lang_IN">Bahasa Indonesia (Indonesian)</string>
+  <string name="txt_Lang_DA">Dansk (Danish)</string>
+  <string name="txt_Lang_KO">한국어 (Korean)</string>
+  <string name="txt_Lang_NO">Norsk (Norwegian)</string>
+  <string name="txt_Lang_FI">Suomi (Finnish)</string>
+  <string name="txt_Lang_SV">Svenska (Swedish)</string>
+  <string name="txt_Lang_TR">Türkçe (Turkish)</string>
+  <string name="txt_Lang_VI">Tiếng Việt (Vietnamese)</string>
+  <string name="txt_Lang_CS">Čeština (Czech)</string>
+  <string name="txt_Lang_MS">Bahasa Melayu (Malay)</string>
+  <string name="txt_Lang_EL">Ελληνικά (Greek)</string>
+  <string name="txt_Lang_PL">Polski (Polish)</string>
+  <string name="txt_Lang_TH">ภาษาไทย (Thai)</string>
+  <string name="txt_Lang_HU">Magyar (Hungarian)</string>
+  <string name="txt_Lang_RO">Limba română (Romanian)</string>
+  <string name="txt_Lang_AF">Afrikaans (Afrikaans)</string>
+  <string name="txt_Lang_SW">Kiswahili (Swahili)</string>
+  <string name="txt_Lang_ZU">isiZulu (Zulu)</string>
+  <string name="txt_Lang_AR">العربية (Arabic)</string>
+  <string name="txt_Lang_SQ">Shqip(Albanian)</string>
+  <string name="txt_Lang_MY">မြန်မာစကား(Burmese)</string>
+  <string name="txt_Lang_IW">עברית(Hebrew)</string>
+  <string name="txt_Lang_KN">ಕನ್ನಡ(Kannada)</string>
+  <string name="txt_Lang_KK">Қазақ(Kazakh)</string>
+  <string name="txt_Lang_ML">മലയാളം(Malayalam)</string>
+  <string name="txt_Lang_SI">සිංහල(Sinhala)</string>
+  <string name="txt_Lang_SO">Soomaali(Somali)</string>
+  <string name="txt_Lang_TE">తెలుగు(Telugu)</string>
+  <string name="txt_Lang_BN">বাংলা(Bengali)</string>
+  <string name="txt_Lang_UR">اردو (Urdu)</string>
+  <string name="txt_Lang_GU">ગુજરાતી(Gujarati)</string>
+  <string name="txt_Lang_TA">தமிழ் (Tamil)</string>
+  <string name="txt_Lang_YO">Yorùbá(Yoruba)</string>
+  <string name="txt_Kezako" ScaleFactor="1">Word Spin: Word Games</string>
+  <string name="txt_Pieces" ScaleFactor="1">Puzzles: Jigsaw Puzzle Games</string>
+  <string name="txt_ShopDesc2">New t-shirts design added weekly!</string>
+  <string name="txt_LucasAndFriendsShopTitle">LUCAS &amp; FRIENDS T-SHIRTS</string>
+  <string name="txt_textrhymesYT">Educational Songs &amp; Nursery Rhymes</string>
+  <string name="txt_ShowOurStoryBtn">Hide "Our Story Button" From Main Menu</string>
+  <string name="txt_ShowShopBtn">Hide "Shop Button" From Main Menu</string>
+  <string name="txt_ShowMoreappBtn">Hide "More Apps Button" From Main Menu</string>
+  <string name="txtShopTitleWithWorkbook" ScaleFactor="1">T-SHIRTS &amp; EDUCATIONAL BOOKS FOR KIDS</string>
+  <!-- <string name="txtTShirtForToddler" ScaleFactor="1">T-SHIRTS FOR TODDLERS</string> -->
+  <!-- <string name="txtEducationalBooks" ScaleFactor="1">EDUCATIONAL BOOKS FOR KIDS</string> -->
+  <string name="txtShopTitleWithWorkbook2" ScaleFactor="1">LUCAS &amp; FRIENDS T-SHIRTS &amp; EDUCATIONAL BOOKS</string>
+  <string name="txtBooksInSetting" ScaleFactor="1">FIRST EVER LUCAS &amp; FRIENDS WORKBOOK</string>
+  <!-- T-Shirts Shop - START -->
+  <string name="txtWaysToSupportUs" ScaleFactor="1">Ways to Support Us</string>
+  <string name="txtTshirtSizeHdr" ScaleFactor="1">T-shirt Sizes For Kids &amp; Parents</string>
+  <string name="txtTshirtSizeDesc" ScaleFactor="1">Reward your child with a t-shirt, and support us :)</string>
+  <string name="txtTshirtSupportPopup" ScaleFactor="1">The best free way to support us is to share our kids' games with schools, friends, social media, and even press (TV &amp; newspapers).</string>
+  <string name="txtVisitStoreDesc" ScaleFactor="1">Visit the store for more awesome t-shirts.</string>
+  <string name="txtVisitStoreBtn" ScaleFactor="1">Visit Store</string>
+  <string name="txtBuyTshirtHdr" ScaleFactor="1">T-shirts for Toddlers</string>
+  <string name="txtBuyTshirtDesc" ScaleFactor="1">Why not reward your child by buying T-shirts and show that you love the characters.</string>
+  <string name="txtBuyTshirtBtn" ScaleFactor="1">Shop Now</string>
+  <string name="txtShopBtn" ScaleFactor="1">Shop</string>
+  <string name="txtShareCap" ScaleFactor="1">SHARE</string>
+  <!-- T-Shirts Shop - END -->
+  <!-- Why Its Free Banner Text -->
+  <string name="txtOurStoryBtnTxt" ScaleFactor="1">OUR STORY</string>
+  <string name="txtWhyItsFreeBannerPage1Title" ScaleFactor="1">OUR STORY</string>
+  <string name="txtWhyItsFreeBannerPage2Title" ScaleFactor="1">Why Giving Back Is Important?</string>
+  <string name="txtWhyItsFreeBannerPage3Title" ScaleFactor="1">How do we keep our kids' apps free?</string>
+  <string name="txtWhyItsFreeBannerPage4Title" ScaleFactor="1">OUR IMPACT - 400+ Million Downloads Makes a Difference</string>
+  <string name="txtShareSpreadStory" ScaleFactor="1">Share Our Story, Help
+Spread The Word!</string>
+  <string name="txtWhyItsFreeBannerPage1Txt1" ScaleFactor="1">Take a moment to look at your children and think
+about where you want them to be in 10, 20 or 30
+years. What opportunities do you want them to have
+in life? A good education? A position from where they
+can make a positive difference for their families and
+community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2" ScaleFactor="1">Our children are our future, and they deserve the best
+opportunities we as parents and communities can
+give them. But not all parents have the time or ability
+to help their children with their homework. And most
+of us, as parents, can probably recognize the wish for
+our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3" ScaleFactor="1">When I became a parent, I knew I would do everything to
+give my daughter the best education and the best
+opportunities as she grows up. But at the same time,
+I felt it was unfair that tens of millions of kids all over the
+world, would not get the same opportunity for even a basic
+education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4" ScaleFactor="1">That’s why I decided to launch the educational apps
+branch of <![CDATA[<b>RV AppStudios</b>]]> to help children get an early
+start learning essential skills like counting, spelling,
+and math… And giving those apps away for <![CDATA[<b>FREE!</b>]]></string>
+  <string name="txtWhyItsFreeBannerPage1Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1" ScaleFactor="1">Children are meant to learn by playing games and
+having fun! So we develop entertaining <![CDATA[<b>FREE</b>]]> kids’
+apps that lets children develop their creativity and test
+their intelligence with fun jigsaw puzzles, challenging
+memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2" ScaleFactor="1">Mobile devices and internet connection is becoming
+available in all corners of the world.
+That is our opportunity as app developers to reach
+and make a positive difference for children
+who do not have access to schools or books,
+but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3" ScaleFactor="1">Our apps are developed to give preschoolers from all
+corners of the world an educational advantage,
+but especially to teach those kids who otherwise
+don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4" ScaleFactor="1">Because getting an early start learning universal skills cre-ates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1" ScaleFactor="1">My team and I have been blessed to be able to make a
+living doing what we love - developing gaming apps
+(for adults). Now we want to give back to children
+around the world by investing our company profits
+into creating some of the most popular apps for
+toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1" ScaleFactor="1">- We simply find making a difference much more
+rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or
+in-app promotions. That’s why we keep our kids’
+applications <![CDATA[<b>100% AD FREE</b>]]> and with <![CDATA[<b>No in-app</b>]]><![CDATA[<b>purchases.</b>]]> The only way we can make preschool
+learning apps available to all children, is by keeping it
+100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3" ScaleFactor="1">Every time we read reviews from happy parents, telling us
+how much their children have developed using our apps
+and playing our games, it shows us that our tiny
+contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4" ScaleFactor="1">We hope our efforts can inspire others to give back
+and make a difference. Especially that the children
+getting a head start through pre-school learning apps,
+becomes the future leaders of change in their
+communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1" ScaleFactor="1">So far, more than 400 million people have downloaded
+our mobile games and Free Kids’ Apps.<![CDATA[<b>- Currently</b>]]><![CDATA[<b> that’s over 15 million downloads every month!</b>]]>
+Two-thirds (14 million) downloads come from
+parents wanting to help their kids begin learning from
+an early age, effectively reducing the risk of falling
+behind as they start in school. It’s these millions of
+children around the world getting a chance for a better
+future that fuels our passion to continue!</string>
+  <!--  For Tall Devices START -->
+  <string name="txtWhyItsFreeBannerPage1Txt1Tall" ScaleFactor="1">Take a moment to look at your children and think about where you want them to be in 10, 20 or 30 years. What opportunities do you want them to have in life? A good education? A position from where they can make a positive difference for their families and community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2Tall" ScaleFactor="1">Our children are our future, and they deserve the best opportunities we as parents and communities can give them. But not all parents have the time or ability to help their children with their homework. And most of us, as parents, can probably recognize the wish for our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3Tall" ScaleFactor="1">When I became a parent, I knew I would do everything to give my daughter the best education and the best opportunities as she grows up. But at the same time, I felt it was unfair that tens of millions of kids all over the world, would not get the same opportunity for even a basic education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4Tall" ScaleFactor="1">That’s why I decided to launch the educational apps branch of <![CDATA[<b>RV AppStudios</b>]]> to help children get an early start learning essential skills like counting, spelling, and math… And giving those apps away for <![CDATA[<b>FREE!</b>]]></string>
+  <string name="txtWhyItsFreeBannerPage1Txt5Tall" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1Tall" ScaleFactor="1">Children are meant to learn by playing games and having fun! So we develop entertaining <![CDATA[<b>FREE</b>]]> kids’ apps that lets children develop their creativity and test their intelligence with fun jigsaw puzzles, challenging memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2Tall" ScaleFactor="1">Mobile devices and internet connection is becoming available in all corners of the world. That is our opportunity as app developers to reach and make a positive difference for children who do not have access to schools or books, but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3Tall" ScaleFactor="1">Our apps are developed to give preschoolers from all corners of the world an educational advantage, but especially to teach those kids who otherwise don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4Tall" ScaleFactor="1">Because getting an early start learning universal skills cre-ates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1Tall" ScaleFactor="1">My team and I have been blessed to be able to make a living doing what we love - developing gaming apps (for adults). Now we want to give back to children around the world by investing our company profits into creating some of the most popular apps for toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1Tall" ScaleFactor="1">- We simply find making a difference much more rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2Tall" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or in-app promotions. That’s why we keep our kids’ applications <![CDATA[<b>100% AD FREE</b>]]> and with <![CDATA[<b>NO in-app purchases.</b>]]> The only way we can make preschool learning apps available to all children, is by keeping it 100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3Tall" ScaleFactor="1">Every time we read reviews from happy parents, telling us how much their children have developed using our apps and playing our games, it shows us that our tiny contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4Tall" ScaleFactor="1">We hope our efforts can inspire others to give back and make a difference. Especially that the children getting a head start through pre-school learning apps, becomes the future leaders of change in their communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5Tall" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1Tall" ScaleFactor="1">So far, more than 400 million people have downloaded our mobile games and Free Kids’ Apps. <![CDATA[<b>- Currently that’s over 15 million downloads every month!</b>]]> More than two-thirds (12 million) of those downloads come from parents wanting to help their kids begin learning from an early age, effectively reducing the risk of falling behind as they start in school. It’s these millions of children around the world getting a chance for a better future that fuels our passion to continue!</string>
+  <!-- For Tall Devices END -->
+  <!-- END - NO NEED LOCALIZATION -->
+  <!-- NEW ADDED - 19-03-24 -->
+  <string name="Sendfeedback" ScaleFactor="1">Mulohaza Yuborish</string>
+  <string name="txt_messagefromdave2">Biz odamlarda yaxshilikni ilhomlantiramiz</string>
+  <string name="txt_GifsandStickers">GIF va Stikerlar</string>
+  <string name="GiphyTenor" ScaleFactor="1">GIF klaviaturangizda @RVAppStudios-ni qidiring</string>
+  <string name="GiphyStickers" ScaleFactor="1">Animatsiyalangan GIF va Stikerlar hozir mavjud!</string>
+  <string name="txt_grown_ups_Section">KATTALAR BO'LIMI</string>
+  <string name="txtInitHelpCustomSettingDesc1">O'yin sozlamalari, ijtimoiy media havolalari, yangiliklar, &amp; Ko'proq.</string>
+  <string name="StoryBehind" ScaleFactor="1">ORTIDAGI HIKOYA "NEGA BIZNING ILOVALARIMIZ BEPUL?"</string>
+  <string name="Intro_Text" ScaleFactor="1">Sizning qo'llab-quvvatlashingiz qadrlanadi! Ota-onalar soʻragan holda, bizning Kids ilovalarimiz, YouTube kanalimiz va boshqalar haqidagi maʼlumotlarni quyida koʻring. Eng so'nggi yangiliklar va yangilanishlar uchun RVappStudios.com saytiga tashrif buyuring</string>
+  <string name="MessageForAdult">Kattalar uchun Xabar</string>
+  <string name="MessageForAdultTitle">Uchun Xabar &lt;color=#FF6300&gt;Kattalar&lt;/color&gt;</string>
+  <string name="MessageForAdult1">Har birimiz o'ziga xos iste'dodga egamiz. Men ilovalar yarataman. Siz ajoyib o'qituvchi, shifokor, rassom va boshqalar bo'lishingiz mumkin. Men yoqtirgan narsamni bepul baham ko'rayotganim kabi, men sizni mahoratingizni baham ko'rishga ilhomlantiraman deb umid qilaman. Boshqalarga yordam berish sizni yaxshi his qiladi va boshqalarni ilhomlantiradi. Biz birgalikda qanday ta'sir qilishimiz mumkinligini o'ylab ko'ring! Lucas &amp; Friends odamlarda yaxshilikni ilhomlantirishni maqsad qiladi. Iltimos, boshqalarga o'z yo'lingiz bilan qaytarib berish orqali bizni qo'llab-quvvatlang.
+</string>
+  <string name="About_Us">Biz Haqimizda</string>
+  <string name="txtDownload_Puzzle_Pack">Rasmlar toʻplami yuklab olinmoqda</string>
+  <string name="txt_play_other_mode">Boshqa Rejimni o'ynang</string>
+  <string name="txt_mayTakeTime">Buni bajarish uchun bir necha daqiqa vaqt ketishi mumkin. Shu bilan birga, siz boshqa rejimlarni o'ynashingiz mumkin.</string>
+  <string name="Christmas_Fun">Rojdestvo O'yin-kulgi</string>
+  <string name="Message_Parents">Ota-onalar Uchun Xabar</string>
+  <string name="For_Parents">Ota-onalar Uchun</string>
+  <string name="Impact_together">Ta'sir Biz Birgalikda Qila Olamiz</string>
+  <string name="OurImpactKids1">Bolalar bizning ilovalarimizdan foydalanishdi</string>
+  <string name="OurImpactKids">1 Milliard</string>
+  <string name="txt_TranslationFeedback">tarjima fikr-mulohazalar</string>
+  <string name="txtEducationalBooks" ScaleFactor="1">BOLALAR UCHUN TA'RIBIY KITOBLAR</string>
+  <string name="txtTShirtForToddler" ScaleFactor="1">BOLALAR UCHUN FUTBOLKALAR</string>
+  <!--  -->
+  <string name="txt_moreworksheetwebsite">Bizning Veb-saytimizdan BEPUL Rang Berish Sahifalarini Yuklab Oling</string>
+  <string ScaleFactor="1" name="Mission_Message">Lucas &amp; Friends: o'rganishni qiziqarli va qulay qilish vazifasi! Bepul ta'lim ilovalari, reklamasiz, hech qachon hech qanday to'lov olinmaydi - bolalar uchun shunchaki toza, quvonchli o'rganish.</string>
+  <string name="Books_Tshirts">Kitoblar &amp; futbolkalar</string>
+  <string name="txt_coloringpages">Rangli Sahifalar</string>
+  <string name="Pixel Coloring">Pikselni Bo'yash</string>
+  <string name="Paint" ScaleFactor="1">Bo'yash</string>
+  <string name="Color_pages" ScaleFactor="1">Rangli Sahifalar</string>
+  <string name="best_Seller">Bozori Chaqqon</string>
+  <string name="Apparel_Accessories">KIYIM VA AKSESSUARLAR</string>
+  <string name="we_Inspire_msg">Lucas &amp; Friends reklamasiz yoki ilova ichidagi xaridlarsiz ehtirosli loyiha sifatida bepul taʼlim bolalar ilovalari bilan boshlandi. Biz dunyoda yaxshilik qilishga, qaytarib berishga va ta'sir o'tkazishga intilamiz. &lt;color=#ff0018&gt;&lt;size=45&gt;1 milliard&lt;/size&gt;&lt;/color&gt; dan ortiq bolalar bizning taʼlim dasturlarimizdan oʻrgandilar. &lt;color=#FF6400&gt;Biz bir kun kelib bolalar brendini yaratish va o'yinchoqlar sotishni tasavvur ham qilmaganmiz!&lt;/color&gt;</string>
+  <string name="txtMission">Qadrlashingiz Mumkin Bo'lgan Missiya</string>
+  <string name="txtBrandTrust">ISHONSHINGIZ MUMKIN BREND</string>
+   <string name="we_Inspire_msg1">Bizni ilhomlantirganingiz va qo'llab-quvvatlaganingiz uchun tashakkur.</string>
+   <string name="we_Inspire">Biz Odamlarga Yaxshilik Ilhomlantiramiz</string>
+   
+   <string name="onboarding1_1">1 Milliard Bola. 192 ta Mamlakat. 17 ta Ilova.</string>
+<string name="onboarding1_2">1000 ta bolaga yordam berish uchun kichik bir orzu sifatida boshlangan narsa milliarddan ortiq odamni qamrab olgan harakatga aylandi.</string>
+<string name="onboarding1_3">Har oy 30 milliondan ortiq bola Lucas &amp; Friends orqali o'rganadi va bularning barchasi mutlaqo reklamasiz.</string>
+<string name="onboarding1_4">Birgalikda biz dunyodagi eng sevimli o'quv brendini yaratmoqdamiz.</string>
+
+<string name="onboarding2_1">Sevgi Bilan Qurilgan, Mehr-oqibat Bilan Quvvatlangan</string>
+<string name="onboarding2_2">Biz hech qachon kompaniya qurishni maqsad qilmaganmiz. Biz shunchaki qaytarib berishni xohladik. Bitta kichik mehr-oqibat go'zal narsaga aylandi. Ota-onalar bizning ilovalarimizni baham ko'rishdi, o'qituvchilar qo'shilishdi va bolalar kichik shaharlardan tortib dunyoning turli burchaklaridagi yirik shaharlargacha o'rganishni boshladilar.</string>
+<string name="onboarding2_3">Lucas &amp; Friends odamlar yaxshilik qilishga ishonishgani uchun o'sdi.</string>
+
+<string name="onboarding3_1">Rahmat, Ota-onalar</string>
+<string name="onboarding3_2">Siz g'ayrioddiy narsaning bir qismisiz, reklama yoki foydaga emas, balki sevgi va berishga asoslangan harakat.</string>
+<string name="onboarding3_3">Ilovalarimizni baham ko'rganingizda, do'stingizga aytganingizda yoki Lucas &amp; Friends o'yinchog'ini sotib olganingizda, siz hamma joyda bolalar uchun bepul o'rganishga yordam berasiz.</string>
+<string name="onboarding3_4">Birgalikda biz yaxshilik qilish dunyoni o'zgartirishi mumkinligini isbotlovchi abadiy brend yaratmoqdamiz.</string>
+
+</resources>

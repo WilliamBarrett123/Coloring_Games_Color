@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea573a9c733ed7e909a1b6cc78a0e9d5, type: 3}
+  m_Name: StampBrush (RegionSupport)
+  m_EditorClassIdentifier:
+  Filters:
+  - {fileID: 11400000, guid: 46872445bcae9db4ca35d270b27cdf3c, type: 2}
+  - {fileID: 11400000, guid: 56e6d10e29f454748bc2fd38d4742858, type: 2}
+  - {fileID: 11400000, guid: a68ee32c630b71d429fc6a27e3d053c4, type: 2}
+  - {fileID: 11400000, guid: 0d1ef15b5d0c60a489b025d4b708b9f4, type: 2}
+  - {fileID: 11400000, guid: 6ac1c1066ecc70044ac08ffca655a472, type: 2}
+  - {fileID: 11400000, guid: cebea256756d8bf4b902fcf705fbc102, type: 2}
+  - {fileID: 11400000, guid: dfeb1dadcde8eb14180a131c781e8e8b, type: 2}
+  - {fileID: 11400000, guid: d1c906c1dd7a8b84fa7810e27d4c6742, type: 2}
+  StartFilter: {fileID: 11400000, guid: 46872445bcae9db4ca35d270b27cdf3c, type: 2}
+  MinSize: {x: 30, y: 30}
+  BaseSize: {x: 1000, y: 1000}

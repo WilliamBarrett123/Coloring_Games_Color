@@ -1,0 +1,721 @@
+<resources>
+  <!-- Color Book -->
+  <!-- Coloring Games -->
+  <string name="txt_more_apps">VEČ APLIKACIJ</string>
+  <string name="txt_holdfor">Zadrži za 3 sekunde</string>
+  <string name="txt_title_for_grown_ups">ZA ODRASLE</string>
+  <string name="txt_userguide_for_grown_ups">Za dostop, vnesi številke</string>
+  <string name="txt_digit_Zero">Nič</string>
+  <string name="txt_digit_One">Ena</string>
+  <string name="txt_digit_Two">Dve</string>
+  <string name="txt_digit_Three">Tri</string>
+  <string name="txt_digit_Four">Štiri</string>
+  <string name="txt_digit_Five">Pet</string>
+  <string name="txt_digit_Six">Šest</string>
+  <string name="txt_digit_Seven">Sedem</string>
+  <string name="txt_digit_Eight">Osem</string>
+  <string name="txt_digit_Nine">Devet</string>
+  <string name="txt_stickershowcase_toys">IGRAČE</string>
+  <string name="txt_stickershowcase_stickers">NALEPKE</string>
+  <string name="txt_stickershowcase_stamps">ŽIGI</string>
+  <string name="txt_stickershowcase_notoys">Brez igrač</string>
+  <string name="txt_stickershowcase_nostickers">Brez nalepk</string>
+  <string name="txt_stickershowcase_nostamps">Brez žigov</string>
+  <string name="txt_pick_a_stamp">IZBERI ŽIG</string>
+  <string name="txt_collectsticker">ZBIRAJ NALEPKE</string>
+  <string name="txt_collectyourGift">PREVZEMI SVOJE DARILO</string>
+  <string name="text_settings">NASTAVITVE</string>
+  <string name="text_enjoying_the_game">Uživaš v igri?</string>
+  <string name="txt_rateUsReview_microsoft">Obišči trgovino za oceno</string>
+  <!-- Please Visit Microsoft Store To Review -->
+  <string name="txt_rateUsReview_amazon">Obišči trgovino za oceno</string>
+  <!-- Please Visit Amazon Appstore To Review -->
+  <string name="txt_rateUsReview_ios">Obišči trgovino za oceno</string>
+  <!-- Please Visit App Store To Review -->
+  <string name="txt_rateUsReview_google">Obišči trgovino za oceno</string>
+  <!-- Please Visit Google Play Store To Review -->
+  <string name="txt_rateUsReview">Obišči trgovino za oceno</string>
+  <!-- Please Visit Google Play Store To Review -->
+  <string name="text_background_music">Glasba v ozadju</string>
+  <string name="text_sound">Zvok</string>
+  <!-- <string name="text_learn_with" comment="This is a text">Learn with</string> -->
+  <string name="text_level">Nivo ###</string>
+  <string name="text_generate_report">Ustvari poročilo</string>
+  <string name="text_view_report_card">Prikaz kartice poročila</string>
+  <string name="text_visible_mode">Viden način</string>
+  <string name="text_VISIBLE_MODE">VIDEN NAČIN</string>
+  <string name="text_more_apps_button">Več tipk aplikacije</string>
+  <string name="text_share">Deli</string>
+  <string name="txt_report_card">POROČILO</string>
+  <string name="txt_number">št.</string>
+  <string name="txt_date_time">Datum/čas</string>
+  <string name="txt_mode">Način</string>
+  <string name="txt_retry">Poskusi znova</string>
+  <string name="txt_no_report">Brez poročila</string>
+  <string name="txt_yes">DA</string>
+  <string name="txt_no">NE</string>
+  <string name="txt_delete_report">Si prepričan, da želiš izbrisati vsa poročila?</string>
+  <string name="txt_supportus_by_share">Podpiraj nas z deljenjem</string>
+  <string name="txt_press_again_exit">Pritisni znova za izhod</string>
+  <string name="txt_kids">Otroci</string>
+  <string name="txt_forparents">Starši</string>
+  <string name="txt_moreapps_by_Rvapps">VEČ APLIKACIJ</string>
+  <!-- MORE APPS BY RV APPSTUDIOS -->
+  <string name="txt_moreapps_for_kids">Igre podjetja RV AppStudios za otroke</string>
+  <string name="txt_moreapps_for_parent">Igre za odrasle podjetja RV AppStudios</string>
+  <string name="txt_Select_Languages">Izberite jezik</string>
+  <string name="txt_Select_Language">Izberite jezik</string>
+  <string name="txtLearnWith">Uči se s ###</string>
+  <string name="txt_why_its_free">NAŠA ZGODBA</string>
+  <string name="txtLanguages">Jeziki</string>
+  <string name="txtOtherLanguages">Drugi jeziki</string>
+  <string name="txt_Report_a_Translation_error">Napaka pri prevajanju poročila</string>
+  <string name="txt_Report_a_Translation_error_msg">Potrebujemo vašo pomoč! Pomembno je, da naša aplikacija uči otroke uporabljati pravilne izraze. Če opazite kakršne koli napake v besedilu, nam s pomočjo spodnjega okvirčka pošljite poročilo o napaki. Hvala!</string>
+  <string name="txt_Report_a_Translation_error_placeholder">Tukaj poročajte o napakah.</string>
+  <string name="txt_send">POŠLJI</string>
+  <string name="txtReadyBundle">Prenos se bo začel v kratkem.</string>
+  <string name="txtDownloadingBundle">Prenos jezikovnega paketa.</string>
+  <string name="txtDownloadBundleError">Jezikovnega paketa ni bilo mogoče prenesti. Poskusite znova kasneje.</string>
+  <string name="txt_Welldone">ODLIČNO OPRAVLJENO!</string>
+  <string name="txt_GoodJob">ZELO DOBRO</string>
+  <string name="txt_ConnectionError">Napaka povezave</string>
+  <string name="txt_InstallNow">Namesti zdaj</string>
+  <string name="txt_PostSuccess">Sporočilo uspešno objavljeno</string>
+  <string name="txtShareNow1">PODPIRA IZOBRAŽEVANJE OTROK</string>
+  <string name="txtShareNow2">Delite in podpirajte izobraževanje otrok. Povejte drugim staršem, učiteljem, šolam in neprofitnim organizacijam.</string>
+  <string name="txtShareNow3">Vaše ocene in podpora nas navdihujejo pri ustvarjanju novih brezplačnih aplikacij za otroke.</string>
+  <string name="txtShareNow4">Podpirajte nas pri našem cilju pomagati 1 milijardi otrok!</string>
+  <string name="txtShareNow">Deli</string>
+  <string name="txt_Play_now">Igraj zdaj</string>
+  <!--Multi Kids User-->
+  <string name="txtWelcome">Dobrodošli</string>
+  <string name="txtChildProfiles">Otrokov profil</string>
+  <string name="txtBtnAdd">DODAJ OTROKA</string>
+  <string name="txtAddHelp">Dodajte profile, da lahko za vsakega otroka shranite nastavitve in ocene.</string>
+  <!--Add multiple children plus save settings for each child and view customized reports for each child.-->
+  <string name="txtAddProfileName">Otrokovo ime</string>
+  <string name="txtEnterName">Vnesite ime ...</string>
+  <string name="txtDefaultName">Otrok ###</string>
+  <!-- EDIT: Child 1 -->
+  <string name="txtMaxLimit">Največ 20 imen</string>
+  <string name="txtEditProfile">Uredi profil</string>
+  <string name="txtDeleteProfile">Izbriši profil</string>
+  <string name="txtDeleteProfileConfirm">Ali ste prepričani, da želite izbrisati profil ###?</string>
+  <string name="txtNo">NE</string>
+  <string name="txtYes">DA</string>
+  <string name="txtNameDuplication">To ime že obstaja!</string>
+  <string name="txtUserChangeMsg">Profil je bil uspešno spremenjen.</string>
+  <string name="txtWrongPswrdMsg">Nepravilen odgovor, poskusi znova.</string>
+  <string name="txtShareWithParents">Deli s starši, šolami, vrtci in drugimi</string>
+  <string name="txtBtnUpdate">Posodobi</string>
+  <string name="txtNew">Novo</string>
+  <string name="txtKidsGames">Igre za otroke</string>
+  <string name="txtParentsGames">Igre za starše</string>
+  <string name="txt_DownloadNow">Prenesi zdaj</string>
+  <string name="txtShareSupport">Deli, če podpiraš izobraževanje</string>
+  <string name="text_showhint">Med učenjem prikazuj namige</string>
+  <string name="txtChangeLanguageHere_English">Spremeni jezik tukaj.</string>
+  <!--Initial Help - START-->
+  <string name="txtInitHelpChangeLangTitle">SPREMENI JEZIK</string>
+  <string name="txtInitHelpChangeLangDesc">Izbiraj med ### različnimi jeziki učenja.</string>
+  <string name="txtInitHelpOurMissionTitle">Naše poslanstvo</string>
+  <string name="txtInitHelpOurMissionDesc">Ustvarjanje aplikacij za otroke je naš #StrastenProjekt, naše poslanstvo pa je izdelava brezplačnih izobraževalnih aplikacij brez oglasov in nakupov v aplikaciji.</string>
+  <string name="txtInitHelpCustomSettingTitle">Prilagodi nastavitve</string>
+  <string name="txtInitHelpCustomSettingDesc">Prilagodite svoje nastavitve za najboljšo izkušnjo učenja.</string>
+  <string name="txtInitMoreHelpTitle">Ali ste vedeli?</string>
+  <string name="txtInitMoreHelpDesc">Imamo še več brezplačnih aplikacij za otroke. So BREZPLAČNE, brez oglasov in nakupov.</string>
+  <!--We have other free kids' learning apps! They're all FREE, with no ads and no purchases.-->
+  <!--Initial Help - END-->
+  <string name="txt_connection_lost">Povezava prekinjena</string>
+  <string name="txt_connectionlost_detail">Težava pri povezovanju z internetom. Preverite nastavitve omrežja.</string>
+  <string name="txtNote">Opomba</string>
+  <string name="txtBtnOK">OK</string>
+  <string name="txtSelectLanguage">IZBERITE JEZIK</string>
+  <string name="txtSelectLanguageInfo">Ali se želite učiti v jeziku ### ali v angleščini?</string>
+  <string name="txtShowIntroAtStart">Na začetku prikaži uvodno animacijo</string>
+  <string name="txtLanguage">Jezik</string>
+  <string name="txt_downloadfromsetting_detail">Imamo še več brezplačnih aplikacij za otroke. So BREZPLAČNE, brez oglasov in nakupov.</string>
+  <string name="txt_free">BREZPLAČNO</string>
+  <string name="txtSettingsButton">NASTAVITVE</string>
+  <string ScaleFactor="1" name="txtInitHelpChangeLangMainTitle">Najprej začni z vodičem pomoči</string>
+  <string ScaleFactor="1" name="txtInitOurStoryDesc">Naše poslanstvo je ustvarjanje zabavnih izobraževalnih aplikacij za otroke, ki bodo BREZPLAČNO na voljo otrokom po vsem svetu.</string>
+  <string ScaleFactor="1" name="txtInitOurStoryDescTitle">Preberite si našo zgodbo</string>
+  <string ScaleFactor="1" name="txtloading">Nalaganje ...</string>
+  <!-- <string ScaleFactor="1" name="txt_gamename">Igre risanja: Sijaj, barvanje, risanje, nauči se risati</string> -->
+  <!-- <string ScaleFactor="1" name="txt_gamenameiOS">Igre risanja: Nariši in pobarvaj</string> -->
+  <string name="txt_gamename" ScaleFactor="1">Coloring Games: Coloring Book, Painting, Glow Draw</string>
+  <string name="txt_gamenameiOS" ScaleFactor="1">Coloring Games: Painting, Glow</string>
+  <string ScaleFactor="1" name="title_quitConfirm">IZHOD IZ IGRE?</string>
+  <string ScaleFactor="1" name="msg_quitConfirm">Ali res želiš zapustiti igro?</string>
+  <string ScaleFactor="1" name="txtBtnBack">NAZAJ</string>
+  <string ScaleFactor="1" name="txtBtnSelect">IZBERI</string>
+  <string ScaleFactor="1" name="txtBtnDelete">IZBRIŠI</string>
+  <string ScaleFactor="1" name="txtBtnNavigate">NAVIGIRAJ</string>
+  <string ScaleFactor="1" name="txtBtnTab">TABULATOR</string>
+  <string ScaleFactor="1" name="txtPressKeyToContinue">Za nadaljevanje pritisni katerokoli tipko ...</string>
+  <string name="txtResolutionError">Ločljivost zaslona je manjša, kot je minimalna zahteva za to igro.</string>
+  <string ScaleFactor="1" name="txtSupportUsByReview">Podpirajte nas, tako da ocenite igro.</string>
+  <string ScaleFactor="1" name="txtRateUsBtn">Ocenite nas</string>
+  <string ScaleFactor="1" name="txtLaterBtn">Kasneje</string>
+  <string ScaleFactor="1" name="txtHavingFun">Se zabavaš?</string>
+  <string ScaleFactor="1" name="txtEnjoyingTheApp">Te aplikacija zabava?</string>
+  <string ScaleFactor="1" name="txtSupportKidsEdu">Podpira otrokovo izobraževanje</string>
+  <string ScaleFactor="1" name="txtWatchInspirVideo">Oglejte si navdih za aplikacije za otroke!</string>
+  <string ScaleFactor="1" name="txtWhyFreeSmall">Zakaj brezplačno in brez oglasov?</string>
+  <!-- EDIT: make it small -->
+  <string ScaleFactor="1" name="txtComingSoonCap">PRIHAJA KMALU</string>
+  <!-- EDIT: make it uppercase -->
+  <!-- T-Shirts Shop - START -->
+  <!-- T-Shirts Shop - START -->
+  <string ScaleFactor="1" name="txtWaysToSupportUs">Kako nas lahko podpirate</string>
+  <string ScaleFactor="1" name="txtTshirtSizeHdr">Majice za otroke in starše vseh velikosti</string>
+  <string ScaleFactor="1" name="txtTshirtSizeDesc">Nagradite svojega otroka z majico in nas podpirajte.</string>
+  <!-- Reward your child with a t-shirt, and support us -->
+  <string ScaleFactor="1" name="txtTshirtSupportPopup">Najboljša in brezplačna podpora nam je deljenje naših iger za otroke s šolami, prijatelji, v družbenih omrežjih in medijih (TV, novice).</string>
+  <!-- The best free way to support us is to share our kids' games with schools, friends, social media, and even press (TV &amp; newspapers). -->
+  <string ScaleFactor="1" name="txtVisitStoreDesc">Obiščite trgovino za več majic.</string>
+  <string ScaleFactor="1" name="txtVisitStoreBtn">Obiščite trgovino</string>
+  <string ScaleFactor="1" name="txtBuyTshirtHdr">Majice za starše in otroke</string>
+  <string ScaleFactor="1" name="txtBuyTshirtDesc">Zakaj ne bi otroka nagradili z majico in pokazali, da obožujete like.</string>
+  <string ScaleFactor="1" name="txtBuyTshirtBtn">Kupi zdaj</string>
+  <string ScaleFactor="1" name="txtShopBtn">TRGOVINA</string>
+  <string ScaleFactor="1" name="txtShareCap">DELI</string>
+  <!-- T-Shirts Shop - END -->
+  <string name="txt_shopConfirmTitle">POTRDI</string>
+  <string name="txt_shopConfirmDetail">Za nadaljevanje boste preusmerjeni na spletno mesto. Ste prepričani, da želite zapustiti to stran?</string>
+  <!-- <string name="txtEarlyAccess" ScaleFactor="1" comment="This text informs user that they .">EARLY ACCESS</string> -->
+  <string ScaleFactor="1" name="txtShopOnAmazon">NAKUPUJTE V AMAZON</string>
+  <!-- EDIT: AMAZON -->
+  <string ScaleFactor="1" name="txtShopOnTspring">NAKUPUJTE V TEESPRING</string>
+  <!-- EDIT: TEESPRING -->
+  <string ScaleFactor="1" name="txtWiderSelection">Široka izbira, dostava po vsem svetu</string>
+  <string ScaleFactor="1" name="txtFollowUs">Sledite nam</string>
+  <string ScaleFactor="1" name="txtTearmAndCondition">*Veljajo pogoji in določila.</string>
+  <string ScaleFactor="1" name="txtGiveAwayInsta">Darila za sledilce na Instagramu*</string>
+  <string ScaleFactor="1" name="txtGiveAwayInsta_1">Z aplikacijo označite svojega otroka. Morda bomo objavili na Instagramu.</string>
+  <!-- New Rate US Start -->
+  <string ScaleFactor="1" name="txtTellUs">Povejte nam, kaj si mislite o tej igri?</string>
+  <string ScaleFactor="1" name="txtHowIsGame">Kakšna je igra?</string>
+  <string ScaleFactor="1" name="txtVeryBad">Zelo slaba</string>
+  <string ScaleFactor="1" name="txtVeryGood">Zelo dobra</string>
+  <string ScaleFactor="1" name="txtReviewAndSupport">Da, ocenite nas in nas podpirajte</string>
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail">Ali bi želeli oceniti aplikacijo v trgovini Play? To bo pomagalo drugim staršem spoznati aplikacijo.</string>
+  <string ScaleFactor="1" name="txtVisitGoogeStore">Obišči trgovino za oceno</string>
+  <string ScaleFactor="1" name="txtEnjoyGame">Uživaš v igri?</string>
+  <string ScaleFactor="1" name="txtThanksForFeedBack">Hvala za vaše povratne informacije</string>
+  <!-- New Rate US END -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_microsoft">Ali bi želeli oceniti aplikacijo v trgovini Microsoft? To bo pomagalo drugim staršem spoznati aplikacijo.</string>
+  <!-- EDIT: Do you mind reviewing the app in the Microsoft Store? &#13;&#10; This will help other parent learn about the app. -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_amazon">Ali bi želeli oceniti aplikacijo v trgovini Amazon? To bo pomagalo drugim staršem spoznati aplikacijo.</string>
+  <!-- EDIT: Do you mind reviewing the app in the Amazon Appstore? &#13;&#10; This will help other parent learn about the app. -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_ios">Ali bi želeli oceniti aplikacijo v trgovini App? To bo pomagalo drugim staršem spoznati aplikacijo.</string>
+  <!-- EDIT: Do you mind reviewing the app in the App Store? &#13;&#10; This will help other parent learn about the app. -->
+  <string ScaleFactor="1" name="txt_selectpicture">Izberi sliko</string>
+  <string ScaleFactor="1" name="txt_artgallery">Galerija umetnin</string>
+  <string ScaleFactor="1" name="txt_myartgallery">Moja galerija umetnin</string>
+  <string ScaleFactor="1" name="txt_print">Natisni</string>
+  <string ScaleFactor="1" name="txt_comingsoon">Prihaja kmalu</string>
+  <string ScaleFactor="1" name="text_clearartgallery">Počisti galerijo umetnin</string>
+  <string ScaleFactor="1" name="txt_delete_gallery">Ste prepričani, da želite počistiti galerijo umetnin?</string>
+  <string ScaleFactor="1" name="text_paintoutsideborder">Dovoli barvanje izven meja</string>
+  <string ScaleFactor="1" name="txt_deletepicture">Izbriši sliko</string>
+  <string ScaleFactor="1" name="txt_suredelete">Ali res želiš izbrisati sliko?</string>
+  <string ScaleFactor="1" name="txt_deletepicture1">Izbriši slike</string>
+  <string ScaleFactor="1" name="txt_suredelete1">Ali res želiš izbrisati vse slike?</string>
+  <string ScaleFactor="1" name="txt_delete">Izbriši</string>
+  <string ScaleFactor="1" name="txt_selectall">Izberi vse</string>
+  <string ScaleFactor="1" name="txt_selectimagetodelete">Izberi slike, ki jih želiš izbrisati</string>
+  <string ScaleFactor="1" name="txt_selectdrawing">Izberi risbo</string>
+  <string ScaleFactor="1" name="txt_newsheet">Nov list</string>
+  <string ScaleFactor="1" name="txt_resetimage">Ali želiš ponastaviti sliko?</string>
+  <string ScaleFactor="1" name="txt_reset">Ponastavi</string>
+  <string name="title_selectLanguage">Izberite jezik</string>
+  <string name="txtChangeLanguageHere_EN">Spremeni jezik tukaj.</string>
+  <!--Home with Vs Audio-->
+  <string name="txt_menuoption_home">Domov</string>
+  <string name="txt_menuoption_settings">Nastavitve</string>
+  <string name="txt_menuoption_shop">Trgovina</string>
+  <string name="txt_menuoption_kidsapps">Aplikacije za otroke</string>
+  <string name="txt_menuoption_parentapps">Aplikacije za starše</string>
+  <string name="txt_menuoption_worksheets">Delovni listi</string>
+  <string name="txt_messagefromdave">SPOROČILO OD</string>
+  <string name="txt_getfeaturedon">POSTANITE SLAVNI NA </string>
+  <string name="txt_tagus">Označite in postanite del naše zgodbe</string>
+  <!-- Tag @RVAppStudios and be a part of our stories -->
+  <string name="txt_heading_printables">ZA TISKANJE</string>
+  <string name="txt_watchinspirationbehind">Oglejte si navdih za aplikacije za otroke!</string>
+  <string name="txt_supportandrate">Podpirajte in ocenite aplikacijo</string>
+  <string name="txt_followusandhelp">SLEDITE NAM IN NAM POMAGAJTE ŠIRITI ZNANJE</string>
+  <!--Home with Non English Country-->
+  <string name="txt_founderof">(Ustanovitelj podjetja RV AppStudios)</string>
+  <string name="txt_getfeatured">POSTANITE SLAVNI NA INSTAGRAMU</string>
+  <string name="txt_takeaphoto-videoof">Posnemite fotografijo ali video otroka, ko uporablja aplikacijo ali prejme certifikat.</string>
+  <!-- Take a photo/video of your child using our app or receiving a certificate. -->
+  <string name="txt_sharetagusonInstagram">Delite in nas označite na Instagramu @RVAppStudios za možnost vzpodbude.</string>
+  <!--you-tube-banner-->
+  <string name="txt_watchkidsrhymes">Oglejte si videoposnetke otrok pri igri in učenju</string>
+  <!--Kids Apps-->
+  <string name="txt_appsforkidsby">Aplikacije za otroke podjetja RV AppStudios</string>
+  <!--Parent Apps-->
+  <string name="txt_appsforparentsby">Aplikacije za starše podjetja RV AppStudios</string>
+  <!--Printables Worksheet-->
+  <string name="txt_worksheets">DELOVNI LISTI</string>
+  <string name="txt_coloringpage">STRAN ZA BARVANJE</string>
+  <string name="txt_downloadmoreworksheet">Prenesite več delovnih listov z naše strani na Pinterestu</string>
+  <!-- Download More Worksheet from Our Pinterest Page -->
+  <string name="txt_FollowUs">SLEDITE NAM NA DRUŽBENIH MEDIJIH</string>
+  <string name="txt_FollowUsDesc">Oglejte si naše strani na Instagramu in YouTube</string>
+  <string name="txtOurStorySettings">Z 14 milijonov prenosov naših iger mesečno iz naših brezplačnih aplikacij za otroke smo postali eden največjih svetovnih razvijalcev izobraževalnih aplikacij za otroke. "In to delamo popolnoma brezplačno."
+
+    "Zakaj?" - Ko sem postala mama, sem vedela, da bom storila vse, da bo moja hči dobila najboljšo možno izobrazbo in najboljše priložnosti, ko bo odraščala. Verjamem, da ima večina staršev podobne želje za svoje otroke in jim želijo nuditi več priložnosti ali boljšo izobrazbo, kot so jo prejeli sami.
+
+    Vendar pa vsi starši nimajo časa ali možnosti pomagati svojim otrokom pri domačih nalogah. In čeprav želim za svojo hčerko vse najboljše, mislim da ni pošteno do vseh desetin milijonov otrok po vsem svetu, da ne morejo uživati enakih možnosti niti osnovnega izobraževanja ali se naučiti brati in pisati.
+
+    Spoznala sem, da imam kot razvijalec aplikacij možnost narediti nekaj glede tega. -"Ne za dobiček", ampak da omogočimo otrokom iz vseh držav sveta učenje osnovnih znanj, kot so štetje, črkovanje in matematika na zabaven način.
+
+    Zato sem pri podjetju "RV AppStudios" ustanovila oddelek za izobraževalne aplikacije z namenom ustvarjanja BREZPLAČNIH aplikacij za pomoč otrokom pri razvijanju njihove kreativnosti, spomina in logičnega razmišljanja ob igranju iger.
+
+    Da bi to dosegli, smo aplikacije in igre razvili tako, da so za otroke varne. Odločila sem se, da dobičke iz drugih oddelkov za razvoj aplikacij namenim "100-% BREZPLAČNIM" aplikacijam za otroke "BREZ OGLASOV" in "BREZ nakupov v aplikaciji".- Edini, ki naj imajo korist od tega, so otroci.
+
+    Naša strast je opazovati otroke pri njihovem napredku z uporabo aplikacij za predšolske otroke in razvoju v bodoče vodje in izvajalce sprememb v svojih skupnostih. In sami financiramo to strast!</string>
+  <string name="txt_messagefromdave1">DAVE</string>
+  <string name="txt_tagus1">@rvappstudios</string>
+  <string name="txtOurGoal">1. Our Goal</string>
+  <string name="txtFindingPurpose">2. Finding Our Purpose</string>
+  <string name="txtPayForward">3. Pay It Forward</string>
+  <string name="txtNoDonation">4. No Donations</string>
+  <string name="txtImpactStatement">5. Impact Statements</string>
+  <string name="txtSupportDevel">6. Supporting Kid's Developers</string>
+  <string name="txtContinue">Nadaljuj</string>
+  <string name="txtinspirationbehind">Navdih v ozadju aplikacij za otroke</string>
+  <string name="txtWorksheetAndColoringPages">Delovni listi in strani za barvanje</string>
+  <string name="txtTapToGetWorkAndColoring">Prenesite, natisnite in vadite s z delovnimi listi za otroke.</string>
+  <!-- Download, print, and practice free worksheets for kids to make learning fun. -->
+  <string name="txtPrintableWorksheet">Delovni listi za tiskanje</string>
+  <string name="txtGreatWayTolearn">Odlična metoda učenja in vadbe.</string>
+  <!-- A great way to learn &amp; practice -->
+  <!-- WHY FREE -->
+  <!-- Why Its Free Banner Text -->
+  <string ScaleFactor="1" name="txtOurStoryBtnTxt">NAŠA ZGODBA</string>
+  <string ScaleFactor="1" name="txtWhyItsFreeBannerPage1Title">NAŠA ZGODBA</string>
+  <string ScaleFactor="1" name="txtWhyItsFreeBannerPage2Title">ZAKAJ JE PODARJANJE POMEMBNO?</string>
+  <string ScaleFactor="1" name="txtWhyItsFreeBannerPage3Title">KAKO OHRANJAMO NAŠE APLIKACIJE BREZPLAČNE?</string>
+  <string ScaleFactor="1" name="txtWhyItsFreeBannerPage4Title">NAŠI DOSEŽKI - Več kot 200 milijonov prenosov nekaj pomeni</string>
+  <string ScaleFactor="1" name="txtShareSpreadStory">Delite našo zgodbo in pomagajte
+širiti znanje!</string>
+  <string name="txtWorksheetPintrest">Prenesite več delovnih listov z naše strani na Pinterestu</string>
+  <!-- Download More Worksheet from Our Pinterest Page -->
+  <string name="txtconnectingPintrest">Povezava s Pinterest</string>
+  <string name="txtconnectingPintrestMsg">Preusmerjeni boste na trgovino Pinterest. Ste prepričani, da želite zapustiti stran?</string>
+  <string name="txtWatchUsYouTube">Glejte nas na YouTubeu</string>
+  <!-- <string name="txtOurStorySettings" comment="This is a button text to view our story.">Our Story</string> -->
+  <string name="txtRateApp">Ocenite zdaj</string>
+  <!-- Rate App -->
+  <string name="txtSubscribeYT">Naročite se na YouTubeu</string>
+  <string name="txtCheckYTVideo">Oglejte si pesmice za otroke in poučne videoposnetke</string>
+  <!-- Check out our kids' rhymes and educational videos -->
+  <string name="txtWatchNowBtn">Glejte zdaj</string>
+  <string name="txtContinueBtn">Nadaljuj</string>
+  <string name="txtCheckYTVideo1">Obiščite @RVAppStudios za izobraževalne videoposnetke.</string>
+  <string name="txtPrint">Natisni</string>
+  <string name="txtconnectingPintrest">Povezava s Pinterest</string>
+  <!-- EDIT: Connect To Pinterest -->
+  <string name="txtconnectingPintrestMsg">Preusmerjeni boste na trgovino Pinterest. Ste prepričani, da želite zapustiti stran?</string>
+  <!-- EDIT: You'll be redirected to Pinterest. Are you sure you want to leave? -->
+  <!-- <string name="txtYouTube">YouTube</string> -->
+  <!-- EDIT: Uncommet  -->
+  <string name="txt_DownloadNowCap">PRENESITE ZDAJ</string>
+  <string name="txt_Play_nowCap">PREDVAJAJ ZDAJ</string>
+  <string name="txt_ConnectionErrorMsg1">Povezava z internetom ni uspela</string>
+  <!-- EDIT: No Internet Connection. -->
+  <string name="txt_ConnectionErrorMsg2">Poskusite znova kasneje!</string>
+  <!-- EDIT: Remove - Unable To Connect and only Please Try Again Later. -->
+  <!-- NEW FOR COLORING BOOK -->
+  <!-- YouTube NEW - START -->
+  <string name="txt_bus">WHEELS ON THE BUS</string>
+  <string name="txt_abc">LEARN ABC LETTERS</string>
+  <string name="txt_123">LEARN 123 NUMBERS</string>
+  <string name="txt_bingo">BINGO SONG</string>
+  <string name="txt_twinkle">TWINKLE TWINKLE</string>
+  <string name="txt_spider">ITSY BITSY SPIDER</string>
+  <string name="txt_kidscaps">OTROCI</string>
+  <string name="txt_rvappstudiosYT">RV AppStudios zdaj na YouTubeu</string>
+  <string name="txt_textrhymesYT">Izobraževalne pesmice in uspavanje</string>
+  <!-- YouTube NEW - END -->
+  <!-- MODE NAME -->
+  <string ScaleFactor="1" name="txt_taptofill">Zabavno barvanje</string>
+  <string ScaleFactor="1" name="txt_fillcolors">Napolni z barvo</string>
+  <string ScaleFactor="1" name="txt_blanksheet">Risanje</string>
+  <string ScaleFactor="1" name="txt_glowmode">Sijoče pisalo</string>
+  <string ScaleFactor="1" name="txt_colorbynumber">Barvanje po številkah</string>
+  <string ScaleFactor="1" name="txt_waterwow">Umetnost z vodo</string>
+  <!-- ** -->
+  <string ScaleFactor="1" name="txtNewGame">NOVA IGRA</string>
+  <string name="txtPrintableSmall">Za natisniti</string>
+  <!-- ************ -->
+  <!-- NO NEED LOCALIZATION -->
+  <string name="txtShareBottomScroll">TRY OUR OTHER KID'S GAMES. SUPPORT US BY SHARING WITH OTHER PARENTS. FOLLOW ON INSTAGRAM @rvappstudios FOR LATEST UPDATES.</string>
+  <string name="txt_why_free">Why Free and without Ads?</string>
+  <string name="txt_why_free_content1">Coloring Games: Coloring Book, Painting, Glow Draw is a project born out of passion. Our goal is to reach kids across the world to give them a little extra educational advantage regardless of their location or schooling options.</string>
+  <string name="txt_why_free_content2">We want children to learn, which is why we built Coloring Games as a full featured app with no third party ads or in-app purchases. It's easy to download and it doesn’t cost a thing, just tap and start the fun.</string>
+  <string name="txt_why_free_content3">Parents can do their part to help, as well. Share this app with friends, family, daycares, and preschools. Post about it on Facebook or Twitter. Even one mention can make a huge difference in a child's life.</string>
+  <string name="txt_why_free_content4">It's tough to find good, kid friendly games these days. We at RV AppStudios are parents ourselves, so we know this challenge firsthand. It’s our goal to keep making free educational apps for kids, but we need your help to spread the word. Together, we can make a difference!</string>
+  <string name="txt_why_free_content5">Thank you for caring about children's education!  </string>
+  <string name="txt_why_free_content6">- RV AppStudios Management</string>
+  <string name="txt_ABC_Name">ABC Kids - Tracing &amp; Phonics</string>
+  <string name="txt_ABC_Desc">Fun phonics &amp; alphabet tracing game for toddlers, preschool &amp; kindergarten kids!</string>
+  <string name="txt_Spell_Name">ABC Spelling - Spell &amp; Phonics</string>
+  <string name="txt_Spell_Desc">Best free spelling and phonics game for toddlers, preschool &amp; kindergarten kids!</string>
+  <string name="txt_123_Name">123 Numbers - Count &amp; Tracing</string>
+  <string name="txt_123_Desc">Fun free way for toddlers &amp; preschoolers to learn numbers, counting, &amp; tracing.</string>
+  <string name="txt_Math_Name">Math Kids - Add, Subtract, Count, and Learn</string>
+  <string name="txt_Math_Desc">Fun free way for preschoolers to learn addition, subtraction, counting and math!</string>
+  <string name="txtWhyFreeTitle1">FREE EDUCATION</string>
+  <string name="txtWhyFreeDesc1">Education is important for young minds. Unfortunately, many children in cities, towns, and remote areas around the world have poor access to quality learning materials. With this app, we can make a difference.</string>
+  <string name="txtWhyFreeTitle2">SHARING</string>
+  <string name="txtWhyFreeDesc2">Technology can help us reach children across the globe and give them a head start with free educational tools. You can help by sharing this app with other parents, daycares, non-profits, and friends. All it takes is a few seconds to change the lives of countless children.</string>
+  <string name="txtWhyFreeTitle3">GIFT OF LEARNING</string>
+  <string name="txtWhyFreeDesc3">We built our educational apps for one reason: to help kids learn. We're parents ourselves, and we know how difficult it is to find teaching materials that children enjoy. This app is our way of helping kids discover the joys of learning and empower them through education.</string>
+  <string name="txtQuickFacts">Quick Facts</string>
+  <string name="txtShareToSupport">Share if you support education</string>
+  <string name="txt1MUsers">1 MILLION MONTHLY APP USERS AND COUNTING</string>
+  <string name="txtQuickFact1">25,000,000 kids have never attended primary school.</string>
+  <string name="txtQuickFact2">131 million girls worldwide are out of school (2015).</string>
+  <string name="txtQuickFact3">274 million primary school children worldwide are not learning basic foundational skills necessary to lead productive and healthy lives.</string>
+  <string name="txtQuickFact4">Education is the most powerful weapon which you can use to change the world. - Nelson Mandela</string>
+  <string name="txtQuickFact5">150 million children ages 3 to 5 who do not have access to pre-primary education.</string>
+  <string name="txtQuickFact6">Education = the key to unlock the limitless potential.</string>
+  <string name="txtDearParents">Dear Parents,</string>
+  <string name="txtParentsInfoNote1">Jigsaw Puzzles Clash is our latest game built for family-friendly entertainment. It includes hundreds of free puzzles, two jigsaw modes, custom puzzle creation, and both single and multiplayer options.</string>
+  <string name="txtParentsInfoNote2">We have not included a link here because the game is not listed under Google Family. You can find it by searching for "Jigsaw Puzzles Clash" in the Google Play Store.</string>
+  <string name="txtParentsInfoNote3">We went out of our way to make sure the new game is a fun experience. It's free to download, too, so grab it and enjoy!</string>
+  <string name="txtThanksForSupport">Thanks for your support!</string>
+  <string name="txtTeamName">RV AppStudios Team</string>
+  <string name="txtPassionProjectDesc" ScaleFactor="1">Our kids apps are our #PassionProject and our mission is to create amazing free kids apps with no ads or paywall. If you support our cause, we would really appreciate your support by sharing app!</string>
+  <string name="txtOurStory_subject" ScaleFactor="1">Support Kids Education</string>
+  <string name="txtOurStory_message" ScaleFactor="1">RV AppStudios supports #kids education by creating Free Kids Apps as a #PassionProject! Doing my part by sharing their AMAZING story, of how they now get over 30 million monthly downloads &amp; are making a difference. [www.rvappstudios.com]</string>
+  <string name="txtOurGoal">1. Our Goal</string>
+  <string name="txtFindingPurpose">2. Finding Our Purpose</string>
+  <string name="txtPayForward">3. Pay It Forward</string>
+  <string name="txtNoDonation">4. No Donations</string>
+  <string name="txtImpactStatement">5. Impact Statements</string>
+  <string name="txtSupportDevel">6. Supporting Kid's Developers</string>
+  <string name="txtYouTube">YouTube</string>
+  <string name="txtYT_Banner"><![CDATA[Nursery Rhymes & Kids Songs, Watch Us on<color=#E70000> YouTube!</color>]]></string>
+  <string name="txt_EnglishWithEng">English</string>
+  <string name="txt_FrenchWithEng">français (French)</string>
+  <string name="txt_GermanyWithEng">Deutsch (German)</string>
+  <string name="txt_PortugueseWithEng">Português (Portuguese)</string>
+  <string name="txt_RussianWithEng">Русский (Russian)</string>
+  <string name="txt_SpanishWithEng">español (Spanish)</string>
+  <string name="txt_Color_Name">Colors &amp; Shapes - Kids Learn Color and Shape</string>
+  <string name="txt_Color_Desc">A free game for kids that teaches colors and shapes through fun learning games!</string>
+  <string name="txt_Puzzle_Name">Puzzle Kids - Animals Shapes and Jigsaw Puzzles</string>
+  <string name="txt_Puzzle_Desc">A fun, free, and educational jigsaw puzzle game for kids and preschoolers.</string>
+  <string name="txtChangeLanguageHere_English">Change preferred language here.</string>
+  <string name="txtChangeLanguageHere_German">Spiele in deiner Sprache.</string>
+  <string name="txtChangeLanguageHere_Spanish">Juega en tu idioma.</string>
+  <string name="txtChangeLanguageHere_French">Jouez dans votre langue</string>
+  <string name="txtChangeLanguageHere_Hindi">पसंदीदा भाषा यहां से बदलें।</string>
+  <string name="txtChangeLanguageHere_Italian">Gioca nella tua lingua.</string>
+  <string name="txtChangeLanguageHere_Japanese">自分の言語でプレイ。</string>
+  <string name="txtChangeLanguageHere_Korean">모국어로 플레이.</string>
+  <string name="txtChangeLanguageHere_Marathi">पसंदीची भाषा येथून बदला.</string>
+  <string name="txtChangeLanguageHere_Punjabi">ਇੱਥੇ ਪ੍ਰਚਲਿਤ ਭਾਸ਼ਾ ਬਦਲੋ.</string>
+  <string name="txtChangeLanguageHere_Portuguese">Jogue no Seu Idioma.</string>
+  <string name="txtChangeLanguageHere_Russian">Играйте на своем языке.</string>
+  <string name="txtChangeLanguageHere_Turkish">Kendi Dilinde Oyna.</string>
+  <string name="txtPassionProjectHeader" ScaleFactor="1">Our Mission</string>
+  <string name="txtPassionProjectShare" ScaleFactor="1">Share if you support education</string>
+  <string name="txtPassionProjectFBShare" ScaleFactor="1">I love #ColoringGames by RV AppStudios, they create free kids apps and this is a #PassionProject to help kids by creating awesome free kids apps!</string>
+  <string name="txtPassionProjectTWShare" ScaleFactor="1">A new way to teach or learn #colors !!! The kids loved it!</string>
+  <string name="txtPassionProjectWhatsAppShare" ScaleFactor="1">I love this #PassionProject for educating kids about colors! Free from third party ads, and there are no in-app purchases.</string>
+  <string name="txtPassionProjectEmailSubject" ScaleFactor="1">Free game for kids - thought you would like it! </string>
+  <string name="txtPassionProjectEmailDesc" ScaleFactor="1">
+Coloring Games is a fun and free game that helps kids learn colors, painting, and drawing.
+
+Best of all, Coloring Games is a #PassionProject and free from in-app purchases and third-party advertisements. Toddlers and adults can enjoy together without interruption.
+
+Download now and let the adventure begin!
+Play Store:
+iTunes:
+</string>
+  <string name="txtPassionProjectNormalShare" ScaleFactor="1">I love #ColoringGames, this is a #PassionProject for kids to learn colors, painting, and drawing.</string>
+  <string name="txtEnglish_EN">English</string>
+  <string name="txtGerman_DE">Deutsch (German)</string>
+  <string name="txtSpanish_ES">Español (Spanish)</string>
+  <string name="txtFrench_FR">Français (French)</string>
+  <string name="txtHindi_HI">हद (Hindi)</string>
+  <string name="txtItalian_IT">Italiano (Italian)</string>
+  <string name="txtJapanese_JA">日本語 (Japanese)</string>
+  <string name="txtKorean_KO">한국어 (Korean)</string>
+  <string name="txtMarathi_MR">मराठी (Marathi)</string>
+  <string name="txtPanjabi_PA">ਪੰਜਾਬੀ (Punjabi)</string>
+  <string name="txtPortuguese_PT">Português (Portuguese)</string>
+  <string name="txtRussian_RU">Русский (Russian)</string>
+  <string name="txtTurkish_TR">Türkçe (Turkish)</string>
+  <string name="txtWhyItsFreeBannerPage1Txt1" ScaleFactor="1">Take a moment to look at your children and think
+about where you want them to be in 10, 20 or 30
+years. What opportunities do you want them to have
+in life? A good education? A position from where they
+can make a positive difference for their families and
+community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2" ScaleFactor="1">Our children are our future, and they deserve the best
+opportunities we as parents and communities can
+give them. But not all parents have the time or ability
+to help their children with their homework. And most
+of us, as parents, can probably recognize the wish for
+our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3" ScaleFactor="1">When I became a parent, I knew I would do everything to
+give my daughter the best education and the best
+opportunities as she grows up. But at the same time,
+I felt it was unfair that tens of millions of kids all over the
+world, would not get the same opportunity for even a basic
+education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4" ScaleFactor="1">That’s why I decided to launch the educational apps
+branch of <![CDATA[<b>RV AppStudios</b>]]> to help children get an early
+start learning essential skills like counting, spelling,
+and math… And giving those apps away for <![CDATA[<b>FREE!</b>]]></string>
+  <string name="txtWhyItsFreeBannerPage1Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1" ScaleFactor="1">Children are meant to learn by playing games and
+having fun! So we develop entertaining <![CDATA[<b>FREE</b>]]> kids’
+apps that lets children develop their creativity and test
+their intelligence with fun jigsaw puzzles, challenging
+memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2" ScaleFactor="1">Mobile devices and internet connection is becoming
+available in all corners of the world.
+That is our opportunity as app developers to reach
+and make a positive difference for children
+who do not have access to schools or books,
+but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3" ScaleFactor="1">Our apps are developed to give preschoolers from all
+corners of the world an educational advantage,
+but especially to teach those kids who otherwise
+don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4" ScaleFactor="1">Because getting an early start learning universal skills cre-
+ates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1" ScaleFactor="1">My team and I have been blessed to be able to make a
+living doing what we love - developing gaming apps
+(for adults). Now we want to give back to children
+around the world by investing our company profits
+into creating some of the most popular apps for
+toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1" ScaleFactor="1">- We simply find making a difference much more
+rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or
+in-app promotions. That’s why we keep our kids’
+applications <![CDATA[<b>100% AD FREE</b>]]> and with <![CDATA[<b>No in-app</b>]]><![CDATA[<b>purchases.</b>]]> The only way we can make preschool
+learning apps available to all children, is by keeping it
+100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3" ScaleFactor="1">Every time we read reviews from happy parents, telling us
+how much their children have developed using our apps
+and playing our games, it shows us that our tiny
+contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4" ScaleFactor="1">We hope our efforts can inspire others to give back
+and make a difference. Especially that the children
+getting a head start through pre-school learning apps,
+becomes the future leaders of change in their
+communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1" ScaleFactor="1">So far, more than 300 million people have downloaded
+our mobile games and Free Kids’ Apps. <![CDATA[<b>- Currently</b>]]><![CDATA[<b> that’s over 12 million downloads every month!</b>]]> More than
+two-thirds (10 million) of those downloads come from
+parents wanting to help their kids begin learning from
+an early age, effectively reducing the risk of falling
+behind as they start in school. It’s these millions of
+children around the world getting a chance for a better
+future that fuels our passion to continue!</string>
+  <string name="txtWhyItsFreeBannerPage1Txt1Tall" ScaleFactor="1">Take a moment to look at your children and think about where you want them to be in 10, 20 or 30 years. What opportunities do you want them to have in life? A good education? A position from where they can make a positive difference for their families and community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2Tall" ScaleFactor="1">Our children are our future, and they deserve the best opportunities we as parents and communities can give them. But not all parents have the time or ability to help their children with their homework. And most of us, as parents, can probably recognize the wish for our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3Tall" ScaleFactor="1">When I became a parent, I knew I would do everything to give my daughter the best education and the best opportunities as she grows up. But at the same time, I felt it was unfair that tens of millions of kids all over the world, would not get the same opportunity for even a basic education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4Tall" ScaleFactor="1">That’s why I decided to launch the educational apps branch of <![CDATA[<b>RV AppStudios</b>]]> to help children get an early start learning essential skills like counting, spelling, and math… And giving those apps away for <![CDATA[<b>FREE!</b>]]></string>
+  <string name="txtWhyItsFreeBannerPage1Txt5Tall" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1Tall" ScaleFactor="1">Children are meant to learn by playing games and having fun! So we develop entertaining <![CDATA[<b>FREE</b>]]> kids’ apps that lets children develop their creativity and test their intelligence with fun jigsaw puzzles, challenging memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2Tall" ScaleFactor="1">Mobile devices and internet connection is becoming available in all corners of the world. That is our opportunity as app developers to reach and make a positive difference for children who do not have access to schools or books, but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3Tall" ScaleFactor="1">Our apps are developed to give preschoolers from all corners of the world an educational advantage, but especially to teach those kids who otherwise don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4Tall" ScaleFactor="1">Because getting an early start learning universal skills cre-ates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1Tall" ScaleFactor="1">My team and I have been blessed to be able to make a living doing what we love - developing gaming apps (for adults). Now we want to give back to children around the world by investing our company profits into creating some of the most popular apps for toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1Tall" ScaleFactor="1">- We simply find making a difference much more rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2Tall" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or in-app promotions. That’s why we keep our kids’ applications <![CDATA[<b>100% AD FREE</b>]]> and with <![CDATA[<b>NO in-app purchases.</b>]]> The only way we can make preschool learning apps available to all children, is by keeping it 100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3Tall" ScaleFactor="1">Every time we read reviews from happy parents, telling us how much their children have developed using our apps and playing our games, it shows us that our tiny contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4Tall" ScaleFactor="1">We hope our efforts can inspire others to give back and make a difference. Especially that the children getting a head start through pre-school learning apps, becomes the future leaders of change in their communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5Tall" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1Tall" ScaleFactor="1">So far, more than 300 million people have downloaded our mobile games and Free Kids’ Apps. <![CDATA[<b>- Currently that’s over 12 million downloads every month!</b>]]> More than two-thirds (10 million) of those downloads come from parents wanting to help their kids begin learning from an early age, effectively reducing the risk of falling behind as they start in school. It’s these millions of children around the world getting a chance for a better future that fuels our passion to continue!</string>
+  <string name="txt_EN">English</string>
+  <string name="txt_HI">हिन्दी</string>
+  <string name="txt_MR">मराठी</string>
+  <string name="txt_ES">Español</string>
+  <string name="txt_FR">Français</string>
+  <string name="txt_DE">Deutsch</string>
+  <string name="txt_PT">Português</string>
+  <string name="txt_RU">русски</string>
+  <string name="txt_FBShareTextTitle">Coloring Games</string>
+  <string name="txt_FBShareText">Painting and coloring app designed for kids, completely free to enjoy! A fun way to keep your toddler entertained for hours! Download now! </string>
+  <string name="txt_WhatsappShareText">Free coloring book app for children to paint and draw in. Free from third party ads, and there are no in-app purchases. </string>
+  <string name="txt_TwitterShareText">Fun and free color &amp; paint app for kids, #toddlers, and families. Download now.</string>
+  <string name="txt_GmailSubject">Free game for kids – thought you would like it!</string>
+  <string name="txt_GmailShareText_1">Coloring Games is a fun and free color &amp; paint app for kids, toddlers, and families.</string>
+  <string name="txt_GmailShareText_2">Best of all, Coloring Games is full-featured and free from in-app purchases and third-party advertisements. Toddlers and adults can enjoy together without interruption.</string>
+  <string name="txt_GmailShareText_3">Download now and let the learning adventure begin </string>
+  <string name="txt_GeneralShareText">Coloring Games designed for kids, completely free to enjoy! A fun way to keep your toddler entertained for hours! Download now </string>
+  <string name="txtPassionProjectMessengerShare" ScaleFactor="1">I love #ColoringGames by RV AppStudios, turning colors into a game by creating #PassionProject for kids.</string>
+  <string name="txtOurStory_message_Amazon" ScaleFactor="1">RV AppStudios supports #kids education by creating Free Kids Apps as a #PassionProject![www.rvappstudios.com]</string>
+  <string name="txtChangeLanguageHere_DE">Spiele in deiner Sprache.</string>
+  <string name="txtChangeLanguageHere_ES">Juega en tu idioma.</string>
+  <string name="txtChangeLanguageHere_FR">Jouez dans votre langue</string>
+  <string name="txtChangeLanguageHere_HI">पसंदीदा भाषा यहां से बदलें।</string>
+  <string name="txtChangeLanguageHere_IT">Gioca nella tua lingua.</string>
+  <string name="txtChangeLanguageHere_JA">自分の言語でプレイ。</string>
+  <string name="txtChangeLanguageHere_KO">모국어로 플레이.</string>
+  <string name="txtChangeLanguageHere_MR">पसंदीची भाषा येथून बदला.</string>
+  <string name="txtChangeLanguageHere_PN">ਇੱਥੇ ਪ੍ਰਚਲਿਤ ਭਾਸ਼ਾ ਬਦਲੋ.</string>
+  <string name="txtChangeLanguageHere_PT">Jogue no Seu Idioma.</string>
+  <string name="txtChangeLanguageHere_RU">Играйте на своем языке.</string>
+  <string name="txtChangeLanguageHere_TR">Kendi Dilinde Oyna.</string>
+  <string name="123_Numbers" ScaleFactor="1">123 Numbers</string>
+  <string name="ABC_Kids" ScaleFactor="1">ABC Kids</string>
+  <string name="ABC_Spelling" ScaleFactor="1">ABC Spelling</string>
+  <string name="Baby_Games" ScaleFactor="1">Baby Games</string>
+  <string name="Colors_Shapes" ScaleFactor="1">Colors &amp; Shapes</string>
+  <string name="Math_Kids" ScaleFactor="1">Math Kids</string>
+  <string name="Multiplication_Kids" ScaleFactor="1">Multiplication Kids</string>
+  <string name="Puzzle_Kids" ScaleFactor="1">Puzzle Kids</string>
+  <string name="Coloring_Games" ScaleFactor="1">Coloring Games</string>
+  <string name="Sight_Words" ScaleFactor="1">Sight Words</string>
+  <string name="Math_Games" ScaleFactor="1">Math Games</string>
+  <string name="Number_Kids" ScaleFactor="1">Number Kids</string>
+  <string name="Drawing_Games" ScaleFactor="1">Drawing Games</string>
+  <string name="Word_Search" ScaleFactor="1">Word Search</string>
+  <string name="Jigsaw_Puzzles_Clash" ScaleFactor="1">Jigsaw Puzzles</string>
+  <string name="Balloon_Paradise" ScaleFactor="1">Balloon Paradise</string>
+  <string name="Christmas_Cookie" ScaleFactor="1">Christmas Cookie</string>
+  <string name="Fruit_Cube_Blast" ScaleFactor="1">Fruit Cube Blast</string>
+  <string name="Gummy_Paradise" ScaleFactor="1">Gummy Paradise</string>
+  <string name="Ice_Cream_Paradise" ScaleFactor="1">Ice Cream Paradise</string>
+  <string name="Pastry_Pop_Blast" ScaleFactor="1">Pastry Pop Blast</string>
+  <string name="Find_The_Differences" ScaleFactor="1">Find The Differences</string>
+  <string name="4_Pics_1_Word" ScaleFactor="1">Pics - Guess the word</string>
+  <string name="2_Pics_1_Word" ScaleFactor="1">Word Pics - Word Games</string>
+  <string name="Cake_Blast" ScaleFactor="1">Cake Blast</string>
+  <string name="Jewel_Gem" ScaleFactor="1">Jewel Gem</string>
+  <string name="Jigsaw_Puzzles_Hexa" ScaleFactor="1">Jigsaw Puzzles Hexa</string>
+  <string name="Odd_One" ScaleFactor="1">Find The Difference</string>
+  <string name="Color_Hexa" ScaleFactor="1">Block Puzzle</string>
+  <string name="txt_Kezako" ScaleFactor="1">Word Spin: Word Games</string>
+  <string name="txt_Pieces" ScaleFactor="1">Puzzles: Jigsaw Puzzle Games</string>
+  <string name="txt_TitleLanguage">Slovenščina</string>
+  <string name="txt_Bonza" ScaleFactor="1">Jigsaw Puzzles Blocks</string>
+  <string name="Block_Puzzle" ScaleFactor="1">Blocks: Block Puzzle Games</string>
+  <string name="Bubble_Pop_Kids" ScaleFactor="1">Bubble Pop: Bubble Shooter</string>
+  <string name="Kids_Games" ScaleFactor="1">Kids Games: For Toddlers 3-5</string>
+  <string name="txt_TranslationFeedback">Prevod Povratne</string>
+  <string name="txt_TranslationFeedbackInfo">Prijavite napako pri prevodu. Ne boste delili občutljivih podatkov.</string>
+  <string name="txt_skip">Preskoči</string>
+  <string name="txt_wait">Prosim, počakajte</string>
+  <string name="txt_langdownloaded">Jezik je prenesen</string>
+  <string name="txtInternetIssue">Težava pri povezovanju z internetom.</string>
+  <string name="title_IndianLanguages">INDIAN LANGUAGES</string>
+  <string name="title_OtherLanguages">DRUGI JEZIKI</string>
+  <string name="txt_ContinueIn">Nadaljuj v ###</string>
+  <string name="txt_EnglishWord">English</string>
+  <string name="txt_OurKidsGames">NAŠE OTROŠKE IGRE</string>
+  <string name="txt_SuggestedLanguages">Predlagani jeziki</string>
+  <string name="txt_VisitOurChannel">OBIŠČITE NAŠ KANAL</string>
+  <string name="txt_followusandshare">SLEDI NAM &amp; DELI NAS</string>
+  <string name="txt_OurImpact">NAŠ VPLIV</string>
+  <string name="txt_OurImpactDesc">RV AppStudios vsak mesec izobražuje več kot &lt;color=#EB0000&gt;14,000,000&lt;/color&gt; otrok z našimi brezplačnimi otroškimi aplikacijami.</string>
+  <string name="txt_KidsApp">APLIKACIJA ZA OTROKE</string>
+  <string name="txt_Countries">DRŽAVE</string>
+  <string name="txt_NoOfKidsUseApp">150.000.000 OTROK BO UPORABLJALO NAŠE APLIKACIJE</string>
+  <string name="txt_Hello">zdravo</string>
+  <string name="txt_SettingDesc">You can customize game settings</string>
+  <string name="txt_RvAppStudios">RV AppStudios</string>
+  <string name="txt_LucasAndFriends">Lucas &amp; Friends</string>
+  <string name="txt_ShopDesc2">Vsak teden dodamo nov dizajn majic!</string>
+  <string name="txt_LucasAndFriendsShopTitle">LUCAS &amp; FRIENDS MAJICE</string>
+  <string name="txt_textrhymesYT">Poučne pesmi &amp; Otroške pesmice</string>
+  <string name="txt_ShowOurStoryBtn">Skrij gumb »Naša zgodba« v glavnem meniju</string>
+  <string name="txt_ShowShopBtn">Skrij "Gumb za trgovino" v glavnem meniju</string>
+  <string name="txt_ShowMoreappBtn">Skrij "Gumb za več aplikacij" v glavnem meniju</string>
+  <string name="txtShopTitleWithWorkbook" ScaleFactor="1">MAJICE &amp; POUČNE KNJIGE ZA OTROKE</string>
+  <string name="txtTShirtForToddler" ScaleFactor="1">MAJICE ZA MALČKE</string>
+  <string name="txtEducationalBooks" ScaleFactor="1">POUČNE KNJIGE ZA OTROKE</string>
+  <string name="txtShopTitleWithWorkbook2" ScaleFactor="1">LUCAS &amp; FRIENDS MAJICE &amp; POUČNE KNJIGE</string>
+  <string name="txtBooksInSetting" ScaleFactor="1">NAJPREJ LUCAS &amp; FRIENDS KNJIGA</string>
+  <string name="txt_AllGamesAreFree">(Vse igre so brezplačne in brez oglasov)</string>
+  <string name="txt_HideButtons">Skrij gumbe</string>
+  <string name="txt_HideButtonsFromMenu">Skrij gumbe v glavnem meniju</string>
+  <string name="txt_SelectParentGate">Izberite Možnosti za odklepanje nastavitve</string>
+  <string name="txt_VisibleMDstng">Izberite Modes to Display</string>
+  <string ScaleFactor="1" name="txt_MessageForKidsTitle">Sporočilo za otroke</string>
+  <string ScaleFactor="1" name="txt_MessageForKids">Vsakdo ima posebne veščine, ki jih obvlada bolje od drugih. Jaz ustvarjam aplikacije, vi ste pa morda odličen učitelj, zdravnik, športnik ali umetnik. Tako kot jaz brezplačno delim, kar imam rad, upam, da se nekoč odločite storiti kaj podobnega. Uporabite svoje posebne veščine in vrnite dobro ljudem okrog vas. Tudi če gre za nekaj preprostega, boste videli, da taka dejavnost poveča vaš občutek dobrote in širi veselje in navdih. Samo pomislite, kaj vse lahko storimo skupaj!</string>
+  <!--
+Everyone has a special skill they can do better than anyone. For me it's creating apps, but you might be a great teacher, doctor, athlete, or artist. In the same way I'm sharing what I love for free, I hope you someday decide to do the same. Use your special skill and give back to those around you. Even if it's something simple, you'll find this act makes you feel good inside, and it spreads joy and inspiration to everyone. Just think of the impact we can make together!
+-->
+  <!-- RATE US TEXT -->
+  <string name="txt_rateThanks">Hvala za ljubezen in podporo. Mi te imamo tudi radi!</string>
+  <!-- Thank you for the love and support. We love you too! -->
+  <string name="txt_rateFeedback">Hvala. Želimo izvedeti, kako vam je bilo všeč. Povejte nam kaj.</string>
+  <!-- Thank you, we would love to hear what you think. Please give us your feedback. -->
+  <string name="txt_rateLetUsKnow">Povejte nam, kako je bila aplikacija všeč vašemu otroku.</string>
+  <!-- Let us know how your child enjoys our app. -->
+  <string name="txt_rateHappySad">Ali ste z aplikacijo zadovoljni?</string>
+  <!-- Are you happy with the app? -->
+  <string name="txt_rateHappy">ZADOVOLJEN/-NA</string>
+  <string name="txt_rateSad">NEZADOVOLJEN/-NA</string>
+  <string name="txtRateDesc1">Ali bi želeli oceniti aplikacijo v trgovini Play? To bo pomagalo drugim staršem spoznati aplikacijo.</string>
+  <!-- Do you mind reviewing the app in the Play Store? This will help other parents learn about the app. -->
+  <string name="txtVeryBadCap">ZELO SLABO</string>
+  <string name="txtGoodCap">DOBRO</string>
+  <string name="txtRateAppBtn">Ocenite nas</string>
+  <string name="txtRateHdr">OCENITE NAS</string>
+  <string name="english_name">Angleščina</string>
+  <string name="Sendfeedback" ScaleFactor="1">Pošlji povratne informacije</string>
+  <string name="UseOurApps">Otroci uporabljajo naše izobraževalne aplikacije vsak mesec.</string>
+  <string name="Lucas_Friends" ScaleFactor="1">Lucas &amp; Friends by RV Appstudios je na YouTube</string>
+  <string name="FindOurApp" ScaleFactor="1">Preiščite RV Appstudios in poiščite naše aplikacije</string>
+  <string name="GiphyTenor" ScaleFactor="1">Poiščite @RVAppStudios na tipkovnici GIF</string>
+  <string name="GiphyStickers" ScaleFactor="1">Animirani GIF-i in nalepke so zdaj na voljo!</string>
+  <string name="Intro_Text" ScaleFactor="1">Za najnovejše novice obiščite RVAppStudios.com!</string>
+  <string name="About_Us">O nas</string>
+  <string name="Christmas_Fun">Božična zabava</string>
+  <string name="txtOurStorySettingsNew">Naša zgodba</string>
+  <string name="OurImpactKids">1 Milijarda</string>
+  <string name="OurImpactKids1">otrok je uporabljalo naše aplikacije</string>
+  <string name="Message_Parents">Sporočilo Za Starše</string>
+  <string name="For_Parents">Za Starše</string>
+  <string name="Impact_together">Vpliv, ki ga lahko dosežemo skupaj</string>
+  <string name="Stylus_Support">PODPORA ZA PISALO</string>
+  <string name="Stylus_info">Have fun with colors using your pen's pressure and tilt</string>
+  <string name="Stylus_Pressure">Pressure sensitive</string>
+  <string name="Stylus_Tilt">Tilt for shading</string>
+  <string name="txt_moreworksheetwebsite">Prenesite BREZPLAČNE Pobarvanke z Našega Spletnega Mesta</string>
+  <string ScaleFactor="1" name="Mission_Message">Lucas &amp; Friends: Poslanstvo narediti učenje zabavno &amp; dostopen! Brezplačne izobraževalne aplikacije, brez oglasov, brez stroškov – samo čisto, veselo učenje za otroke.</string>
+  <string name="Books_Tshirts">Knjige &amp; majice</string>
+  <string name="txt_coloringpages">Pobarvanke</string>
+  <string name="Pixel Coloring">Barvanje Pikslov</string>
+  <string name="RateUsNew">Ali uživate v naši igri? Vaše mnenje pomaga širiti naše poslanstvo in brezplačne aplikacije drugim staršem.</string>
+  <string name="Paint" ScaleFactor="1">Barvni</string>
+  <string name="Color_pages" ScaleFactor="1">Barvne Strani</string>
+  <string name="best_Seller">Najbolje Prodajano</string>
+  <string name="Apparel_Accessories">OBLAČILA IN DODATKI</string>
+  <string name="we_Inspire_msg">Lucas &amp; Friends so začeli z brezplačnimi izobraževalnimi aplikacijami za otroke kot strasten projekt brez oglasov ali nakupov v aplikaciji. Prizadevamo si delati dobro v svetu, vračati in vplivati. Več kot &lt;color=#ff0018&gt;&lt;size=45&gt;1 milijarda&lt;/size&gt;&lt;/color&gt; otrok se je učilo iz naših izobraževalnih aplikacij. &lt;color=#FF6400&gt;Nikoli si nismo predstavljali, da bomo nekega dne zgradili blagovno znamko za otroke in prodajali igrače! &lt;/color&gt;</string>
+  <string name="txtMission">Poslanstvo, Ki Ga Lahko Cenite</string>
+  <string name="txtBrandTrust">ZNAMKA, KI JI LAHKO ZAUPATE</string>
+  <string name="we_Inspire">Navdihujemo Dobro v Ljudeh</string>
+  
+  <string name="onboarding1_1">1 Milijarda Otrok. 192 Držav. 17 Aplikacij.</string>
+<string name="onboarding1_2">Kar se je začelo kot majhna želja pomagati tisoč otrokom, je danes gibanje, ki je doseglo več kot milijardo src.</string>
+<string name="onboarding1_3">Vsak mesec se več kot 30 milijonov otrok uči z Lucas &amp; Friends, popolnoma brez oglasov.</string>
+<string name="onboarding1_4">Skupaj gradimo najbolj priljubljeno blagovno znamko za učenje na svetu.</string>
+
+<string name="onboarding2_1">Zgrajeno z Ljubeznijo, Poganjano s Prijaznostjo</string>
+<string name="onboarding2_2">Nikoli nismo želeli ustanoviti podjetja, želeli smo le vračati dobro. Majhno dejanje prijaznosti je preraslo v nekaj čudovitega. Starši so delili naše aplikacije, učitelji so se pridružili, otroci pa so se začeli učiti od majhnih vasi do velikih mest po svetu.</string>
+<string name="onboarding2_3">Lucas &amp; Friends je rasel, ker so ljudje verjeli v moč dobrega.</string>
+
+<string name="onboarding3_1">Hvala Vam, Starši</string>
+<string name="onboarding3_2">Ste del nečesa izjemnega, gibanja, ki ni zgrajeno na oglasih ali dobičku, temveč na ljubezni in deljenju.</string>
+<string name="onboarding3_3">Vsakič, ko delite naše aplikacije, priporočite prijatelju ali kupite igračo Lucas &amp; Friends, pomagate ohranjati brezplačno učenje za otroke po vsem svetu.</string>
+<string name="onboarding3_4">Skupaj gradimo trajno blagovno znamko, ki dokazuje, da lahko dobrota resnično spremeni svet.</string>
+
+</resources>

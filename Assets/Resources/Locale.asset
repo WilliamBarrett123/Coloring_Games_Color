@@ -1,0 +1,869 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d0363f30eaf02e5f0d5265d993fa0e6, type: 3}
+  m_Name: Locale
+  m_EditorClassIdentifier:
+  LocaleManagerData:
+  - languageName: English
+    languageTitle: English
+    languageLocale: EN
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: CA
+      langaugeOrder: 1
+    - regionId: UK
+      langaugeOrder: 1
+    - regionId: IT
+      langaugeOrder: 2
+    - regionId: VN
+      langaugeOrder: 2
+    - regionId: NL
+      langaugeOrder: 3
+    - regionId: GR
+      langaugeOrder: 2
+    - regionId: MY
+      langaugeOrder: 2
+    langaugeSequence: 1
+  - languageName: French
+    languageTitle: Français
+    languageLocale: FR
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: CH
+      langaugeOrder: 2
+    - regionId: FR
+      langaugeOrder: 1
+    - regionId: GF
+      langaugeOrder: 1
+    - regionId: PF
+      langaugeOrder: 1
+    - regionId: TF
+      langaugeOrder: 1
+    - regionId: CA
+      langaugeOrder: 2
+    - regionId: BE
+      langaugeOrder: 2
+    - regionId: VN
+      langaugeOrder: 2
+    - regionId: NL
+      langaugeOrder: 2
+    langaugeSequence: 17
+  - languageName: czech
+    languageTitle: Čeština
+    languageLocale: CS
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 38
+  - languageName: Danish
+    languageTitle: Dansk
+    languageLocale: DA
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 47
+  - languageName: German
+    languageTitle: Deutsch
+    languageLocale: DE
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: BR
+      langaugeOrder: 2
+    - regionId: DR
+      langaugeOrder: 1
+    - regionId: CH
+      langaugeOrder: 1
+    - regionId: FR
+      langaugeOrder: 2
+    - regionId: GF
+      langaugeOrder: 2
+    - regionId: PF
+      langaugeOrder: 2
+    - regionId: TF
+      langaugeOrder: 2
+    - regionId: CZ
+      langaugeOrder: 4
+    - regionId: BE
+      langaugeOrder: 3
+    - regionId: NL
+      langaugeOrder: 4
+    langaugeSequence: 7
+  - languageName: Greek
+    languageTitle: Ελληνικά
+    languageLocale: EL
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: GR
+      langaugeOrder: 1
+    langaugeSequence: 36
+  - languageName: Spanish
+    languageTitle: Español
+    languageLocale: ES
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: MX
+      langaugeOrder: 1
+    - regionId: ES
+      langaugeOrder: 1
+    langaugeSequence: 2
+  - languageName: Finnish
+    languageTitle: Suomi
+    languageLocale: FI
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: FI
+      langaugeOrder: 1
+    langaugeSequence: 35
+  - languageName: Hungarian
+    languageTitle: Magyar
+    languageLocale: HU
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: CZ
+      langaugeOrder: 6
+    - regionId: RO
+      langaugeOrder: 2
+    langaugeSequence: 41
+  - languageName: Indonesian
+    languageTitle: Bahasa Indonesia
+    languageLocale: IN
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: ID
+      langaugeOrder: 2
+    langaugeSequence: 25
+  - languageName: Italian
+    languageTitle: Italiano
+    languageLocale: IT
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: CH
+      langaugeOrder: 3
+    - regionId: IT
+      langaugeOrder: 1
+    langaugeSequence: 21
+  - languageName: Japanese
+    languageTitle: '日本語 '
+    languageLocale: JA
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: JP
+      langaugeOrder: 1
+    langaugeSequence: 11
+  - languageName: Korean
+    languageTitle: 한국어
+    languageLocale: KO
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: KP
+      langaugeOrder: 1
+    - regionId: KR
+      langaugeOrder: 1
+    langaugeSequence: 8
+  - languageName: Malay
+    languageTitle: Bahasa Melayu
+    languageLocale: MS
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: MY
+      langaugeOrder: 1
+    langaugeSequence: 16
+  - languageName: Dutch
+    languageTitle: Nɛðərləndz
+    languageLocale: NL
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: BE
+      langaugeOrder: 1
+    - regionId: NL
+      langaugeOrder: 1
+    langaugeSequence: 33
+  - languageName: Norwegian
+    languageTitle: Norsk
+    languageLocale: NO
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 49
+  - languageName: Polish
+    languageTitle: Polski
+    languageLocale: PL
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: PL
+      langaugeOrder: 1
+    langaugeSequence: 24
+  - languageName: Portugese
+    languageTitle: Português
+    languageLocale: PT
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 3
+  - languageName: Romanian
+    languageTitle: Limba română
+    languageLocale: RO
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: RO
+      langaugeOrder: 1
+    langaugeSequence: 34
+  - languageName: Russian
+    languageTitle: Русский
+    languageLocale: RU
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: RU
+      langaugeOrder: 1
+    - regionId: UA
+      langaugeOrder: 2
+    - regionId: BY
+      langaugeOrder: 1
+    - regionId: PL
+      langaugeOrder: 2
+    - regionId: KZ
+      langaugeOrder: 1
+    langaugeSequence: 6
+  - languageName: Slovak
+    languageTitle: slovenčina
+    languageLocale: SK
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: CZ
+      langaugeOrder: 2
+    langaugeSequence: 50
+  - languageName: Swedish
+    languageTitle: Svenska
+    languageLocale: SV
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: FI
+      langaugeOrder: 2
+    - regionId: SE
+      langaugeOrder: 1
+    langaugeSequence: 42
+  - languageName: Turkish
+    languageTitle: Türkçe
+    languageLocale: TR
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: TR
+      langaugeOrder: 1
+    langaugeSequence: 9
+  - languageName: Vietnamese
+    languageTitle: Tiếng Việt
+    languageLocale: VI
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: VN
+      langaugeOrder: 1
+    langaugeSequence: 19
+  - languageName: Chinese-simplified
+    languageTitle: 简体中文
+    languageLocale: ZHsi
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 26
+  - languageName: Chinese-traditional
+    languageTitle: 繁體中文
+    languageLocale: ZHtr
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 27
+  - languageName: Hindi
+    languageTitle: िहꀢदी
+    languageLocale: HI
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 12800000, guid: a7ee8d85121c961489398f8c7661a988, type: 3}
+    regionData:
+    - regionId: IN
+      langaugeOrder: 1
+    langaugeSequence: 4
+  - languageName: Marathi
+    languageTitle: मराठी
+    languageLocale: MR
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 12800000, guid: a7ee8d85121c961489398f8c7661a988, type: 3}
+    regionData:
+    - regionId: IN
+      langaugeOrder: 2
+    langaugeSequence: 15
+  - languageName: Thai
+    languageTitle: ภาษาไทย
+    languageLocale: TH
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 0
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: TH
+      langaugeOrder: 1
+    langaugeSequence: 31
+  - languageName: Afrikaans
+    languageTitle: Afrikaans
+    languageLocale: AF
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: ZA
+      langaugeOrder: 1
+    - regionId: CF
+      langaugeOrder: 1
+    langaugeSequence: 46
+  - languageName: Swahili
+    languageTitle: Kiswahili
+    languageLocale: SW
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: ZA
+      langaugeOrder: 1
+    - regionId: CF
+      langaugeOrder: 1
+    langaugeSequence: 39
+  - languageName: Arabic
+    languageTitle: ﺔﻴﺑﺮﻌﻟﺍ
+    languageLocale: AR
+    languageType: 0
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: 18c4136fda9ddcb488ae68cf1e0d1233, type: 3}
+    regionData:
+    - regionId: FR
+      langaugeOrder: 3
+    - regionId: GF
+      langaugeOrder: 3
+    - regionId: PF
+      langaugeOrder: 3
+    - regionId: TF
+      langaugeOrder: 3
+    - regionId: EG
+      langaugeOrder: 1
+    - regionId: TR
+      langaugeOrder: 2
+    langaugeSequence: 10
+  - languageName: Persian
+    languageTitle: ﯽﺳﺭﺎﻓ
+    languageLocale: FA
+    languageType: 0
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: 18c4136fda9ddcb488ae68cf1e0d1233, type: 3}
+    regionData: []
+    langaugeSequence: 20
+  - languageName: 'Bhojpuri '
+    languageTitle: भोजपुरी
+    languageLocale: BHO
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: a7ee8d85121c961489398f8c7661a988, type: 3}
+    regionData:
+    - regionId: IN
+      langaugeOrder: 2
+    langaugeSequence: 22
+  - languageName: Albanian
+    languageTitle: Shqip
+    languageLocale: SQ
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 0
+  - languageName: Burmese
+    languageTitle: မြန်မာဘ
+    languageLocale: MY
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: 22ae13c29ece8e8458f13179b8b15b5c, type: 3}
+    regionData:
+    - regionId: BD
+      langaugeOrder: 2
+    langaugeSequence: 0
+  - languageName: Hebrew
+    languageTitle: עברית
+    languageLocale: IW
+    languageType: 0
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: 18c4136fda9ddcb488ae68cf1e0d1233, type: 3}
+    regionData:
+    - regionId: IL
+      langaugeOrder: 1
+    langaugeSequence: 0
+  - languageName: Kannada
+    languageTitle: ಕನ್ನಡ
+    languageLocale: KN
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: 03c4fbf7a787f2644924d88f957de4e3, type: 3}
+    regionData:
+    - regionId: IN
+      langaugeOrder: 6
+    langaugeSequence: 30
+  - languageName: Kazakh
+    languageTitle: Қазақ
+    languageLocale: KK
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 40
+  - languageName: Malayalam
+    languageTitle: മലയാളം
+    languageLocale: ML
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: e3a434dd5ca95f444955d5a42fe51191, type: 3}
+    regionData:
+    - regionId: IN
+      langaugeOrder: 8
+    langaugeSequence: 32
+  - languageName: Sinhala
+    languageTitle: සිංහල
+    languageLocale: SI
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: 9a20bc1d8f04bb147ab705d4c496d5c3, type: 3}
+    regionData:
+    - regionId: LK
+      langaugeOrder: 1
+    langaugeSequence: 0
+  - languageName: Somali
+    languageTitle: Soomaali
+    languageLocale: SO
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: ZA
+      langaugeOrder: 1
+    - regionId: CF
+      langaugeOrder: 1
+    langaugeSequence: 0
+  - languageName: Telugu
+    languageTitle: తెలుగు
+    languageLocale: TE
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: be1680c94b9dd7c429f60df5f9fbc4e6, type: 3}
+    regionData:
+    - regionId: IN
+      langaugeOrder: 5
+    langaugeSequence: 14
+  - languageName: Bengali
+    languageTitle: বাংলা
+    languageLocale: BN
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: 76416bb0ea1dee94c9ab0630210df014, type: 3}
+    regionData:
+    - regionId: IN
+      langaugeOrder: 2
+    - regionId: BD
+      langaugeOrder: 1
+    langaugeSequence: 5
+  - languageName: Catalan
+    languageTitle: català
+    languageLocale: CA
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 51
+  - languageName: Ukrainian
+    languageTitle: Українська
+    languageLocale: UK
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData:
+    - regionId: RU
+      langaugeOrder: 2
+    - regionId: UA
+      langaugeOrder: 1
+    - regionId: CZ
+      langaugeOrder: 5
+    langaugeSequence: 29
+  - languageName: Croatian
+    languageTitle: hrvatski
+    languageLocale: HR
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 48
+  - languageName: Bulgarian
+    languageTitle: български
+    languageLocale: BG
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 45
+  - languageName: Nepali
+    languageTitle: नेपाली
+    languageLocale: NE
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: a28876ad8d1213f4ab216f4d3dc6f975, type: 3}
+    regionData:
+    - regionId: NP
+      langaugeOrder: 1
+    langaugeSequence: 37
+  - languageName: Serbian
+    languageTitle: српски
+    languageLocale: SR
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 44
+  - languageName: Lithuanian
+    languageTitle: lietuvių kalba
+    languageLocale: LT
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 52
+  - languageName: Basque
+    languageTitle: Euskara
+    languageLocale: EU
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 56
+  - languageName: Estonian
+    languageTitle: eesti keel
+    languageLocale: ET
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 55
+  - languageName: Latvian
+    languageTitle: latviešu valoda
+    languageLocale: LV
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 54
+  - languageName: Slovenian
+    languageTitle: slovenščina
+    languageLocale: SL
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 0
+  - languageName: Tamil
+    languageTitle: தமிழ்
+    languageLocale: TA
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: dcd41abf9608e6b4caebf9904db598cb, type: 3}
+    regionData:
+    - regionId: IN
+      langaugeOrder: 7
+    langaugeSequence: 18
+  - languageName: Urdu
+    languageTitle: 'اردو '
+    languageLocale: UR
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: 18c4136fda9ddcb488ae68cf1e0d1233, type: 3}
+    regionData:
+    - regionId: IN
+      langaugeOrder: 10
+    - regionId: PK
+      langaugeOrder: 1
+    langaugeSequence: 13
+  - languageName: Gujarati
+    languageTitle: ગુજરાતી
+    languageLocale: GU
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: 4d2740813ed539f40b8082af2a6b6786, type: 3}
+    regionData:
+    - regionId: IN
+      langaugeOrder: 3
+    langaugeSequence: 23
+  - languageName: Punjabi
+    languageTitle: ਪੰਜਾਬੀ
+    languageLocale: PA
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 12800000, guid: f71589c83659eb2489c4ed1cbd54c527, type: 3}
+    regionData:
+    - regionId: IN
+      langaugeOrder: 4
+    langaugeSequence: 12
+  - languageName: Filipino
+    languageTitle: Pilipinas
+    languageLocale: FIL
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 28
+  - languageName: Yoruba
+    languageTitle: Yorùbá
+    languageLocale: YO
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 13
+  - languageName: Uzbek
+    languageTitle: O'zbek tili
+    languageLocale: UZ
+    languageType: 1
+    languageScaleFactor: 1
+    languageFlag: {fileID: 0}
+    isAvailable: 1
+    languageLineSpacing: 100
+    LanguageFont: {fileID: 0}
+    regionData: []
+    langaugeSequence: 13

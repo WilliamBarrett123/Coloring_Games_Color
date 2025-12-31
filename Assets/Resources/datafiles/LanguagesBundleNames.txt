@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguagesBundleNames xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Language LangName="English" LangCode="EN" LangBundleName="sound_en" AWSBundleName = "sound_en" /> 
+<Language LangName="French" LangCode="FR" LangBundleName="sound_fr" AWSBundleName = "sound_fr" /> 
+<Language LangName="German" LangCode="DE" LangBundleName="sound_de" AWSBundleName = "sound_de"/> 
+<Language LangName="Hindi" LangCode="HI" LangBundleName="sound_hi" AWSBundleName = "sound_hi"/> 
+<Language LangName="Marathi" LangCode="MR" LangBundleName="sound_mr" AWSBundleName = "sound_mr"/> 
+<!-- <Language LangName="Marathi" LangCode="MR" LangBundleName="sound_mrr" />  -->
+<Language LangName="Portuguese" LangCode="PT" LangBundleName="sound_pt" AWSBundleName = "sound_pt"/> 
+<Language LangName="Spanish" LangCode="ES" LangBundleName="sound_es" AWSBundleName = "sound_es"/>
+<Language LangName="Basque" LangCode="EU" LangBundleName="sound_common" AWSBundleName = "sound_common"/> 
+<Language LangName="Estonian" LangCode="ET" LangBundleName="sound_common" AWSBundleName = "sound_common"/> 
+<Language LangName="Latvian" LangCode="LV" LangBundleName="sound_common" AWSBundleName = "sound_common"/> 
+<Language LangName="Slovenian" LangCode="SL" LangBundleName="sound_common" AWSBundleName = "sound_common"/> 
+<Language LangName="Bhojpuri" LangCode="BHO" LangBundleName="sound_common" AWSBundleName = "sound_common"/> 
+<Language LangName="Albanian" LangCode="SQ" LangBundleName="sound_common" AWSBundleName = "sound_common"/> 
+<Language LangName="Burmese" LangCode="MY" LangBundleName="sound_common" AWSBundleName = "sound_common"/> 
+<Language LangName="Hebrew" LangCode="IW" LangBundleName="sound_common" AWSBundleName = "sound_common"/> 
+<Language LangName="Kazakh" LangCode="KK" LangBundleName="sound_common" AWSBundleName = "sound_common"/> 
+<Language LangName="Sinhala" LangCode="SI" LangBundleName="sound_common" AWSBundleName = "sound_common"/> 
+<Language LangName="Somali" LangCode="SO" LangBundleName="sound_common" AWSBundleName = "sound_common"/> 
+<Language LangName="Yoruba" LangCode="YO" LangBundleName="sound_common" AWSBundleName = "sound_common"/> 
+<Language LangName="Russian" LangCode="RU" LangBundleName="sound_ru_uk" AWSBundleName = "sound_ru"/> 
+<Language LangName="Ukrainian" LangCode="UK" LangBundleName="sound_ru_uk" AWSBundleName = "sound_uk"/>
+<Language LangName="ChineseSimplified" LangCode="ZHsi" LangBundleName="sound_zhsi_zhtr" AWSBundleName = "sound_zhsi"/> 
+<Language LangName="ChineseTraditional" LangCode="ZHtr" LangBundleName="sound_zhsi_zhtr" AWSBundleName = "sound_zhtr"/>
+<Language LangName="Afrikaans" LangCode="AF" LangBundleName="sound_af_sw" AWSBundleName = "sound_af"/> 
+<Language LangName="Swahili" LangCode="SW" LangBundleName="sound_af_sw" AWSBundleName = "sound_sw"/> 
+<Language LangName="Turkish" LangCode="TR" LangBundleName="sound_tr_cs" AWSBundleName = "sound_tr"/> 
+<Language LangName="Czech" LangCode="CS" LangBundleName="sound_tr_cs" AWSBundleName = "sound_cs"/> 
+<Language LangName="Malay" LangCode="MS" LangBundleName="sound_ms_in" AWSBundleName = "sound_ms"/> 
+<Language LangName="Indonesian" LangCode="IN" LangBundleName="sound_ms_in" AWSBundleName = "sound_in"/> 
+<Language LangName="Finnish" LangCode="FI" LangBundleName="sound_fi_hu" AWSBundleName = "sound_fi"/> 
+<Language LangName="Hungarian" LangCode="HU" LangBundleName="sound_fi_hu" AWSBundleName = "sound_hu"/> 
+<Language LangName="Croatian" LangCode="HR" LangBundleName="sound_hr_sr" AWSBundleName = "sound_hr"/> 
+<Language LangName="Serbian" LangCode="SR" LangBundleName="sound_hr_sr" AWSBundleName = "sound_sr"/> 
+<Language LangName="Romanian" LangCode="RO" LangBundleName="sound_ro_it" AWSBundleName = "sound_ro"/> 
+<Language LangName="Italian" LangCode="IT" LangBundleName="sound_ro_it" AWSBundleName = "sound_it"/> 
+<Language LangName="Arabic" LangCode="AR" LangBundleName="sound_ar_fa" AWSBundleName = "sound_ar"/> 
+<Language LangName="Persian" LangCode="FA" LangBundleName="sound_ar_fa" AWSBundleName = "sound_fa"/>
+<Language LangName="Swedish" LangCode="SV" LangBundleName="sound_sv_no" AWSBundleName = "sound_sv"/> 
+<Language LangName="Norwegian" LangCode="NO" LangBundleName="sound_sv_no" AWSBundleName = "sound_no"/> 
+<Language LangName="Bulgarian" LangCode="BG" LangBundleName="sound_bg_ca" AWSBundleName = "sound_bg"/> 
+<Language LangName="Catalan" LangCode="CA" LangBundleName="sound_bg_ca" AWSBundleName = "sound_ca"/> 
+<Language LangName="Dutch" LangCode="NL" LangBundleName="sound_nl_el" AWSBundleName = "sound_nl"/> 
+<Language LangName="Greek" LangCode="EL" LangBundleName="sound_nl_el" AWSBundleName = "sound_el"/> 
+<Language LangName="Japanese" LangCode="JA" LangBundleName="sound_ja_pl_da" AWSBundleName = "sound_ja"/> 
+<Language LangName="Polish" LangCode="PL" LangBundleName="sound_ja_pl_da" AWSBundleName = "sound_pl"/> 
+<Language LangName="Danish" LangCode="DA" LangBundleName="sound_ja_pl_da" AWSBundleName = "sound_da"/> 
+<Language LangName="Slovak" LangCode="SK" LangBundleName="sound_sk_ko" AWSBundleName = "sound_sk"/> 
+<Language LangName="Korean" LangCode="KO" LangBundleName="sound_sk_ko" AWSBundleName = "sound_ko"/> 
+<Language LangName="Filipino" LangCode="FIL" LangBundleName="sound_fil_vi" AWSBundleName = "sound_fil"/>  
+<Language LangName="Vietnamese" LangCode="VI" LangBundleName="sound_fil_vi" AWSBundleName = "sound_vi"/> 
+<Language LangName="Lithuanian" LangCode="LT" LangBundleName="sound_lt_ne_th" AWSBundleName = "sound_lt"/> 
+<Language LangName="Nepali" LangCode="NE" LangBundleName="sound_lt_ne_th" AWSBundleName = "sound_ne"/> 
+<Language LangName="Thai" LangCode="TH" LangBundleName="sound_lt_ne_th" AWSBundleName = "sound_th"/>
+<Language LangName="Gujarati" LangCode="GU" LangBundleName="sound_gu_pa" AWSBundleName = "sound_gu"/> 
+<Language LangName="Punjabi" LangCode="PA" LangBundleName="sound_gu_pa" AWSBundleName = "sound_pa"/>
+<Language LangName="Telugu" LangCode="TE" LangBundleName="sound_te_kn" AWSBundleName = "sound_te"/> 
+<Language LangName="Kannada" LangCode="KN" LangBundleName="sound_te_kn" AWSBundleName = "sound_kn"/> 
+<Language LangName="Tamil" LangCode="TA" LangBundleName="sound_ta_ml" AWSBundleName = "sound_ta"/> 
+<Language LangName="Malayalam" LangCode="ML" LangBundleName="sound_ta_ml" AWSBundleName = "sound_ml"/> 
+<Language LangName="Bengali" LangCode="BN" LangBundleName="sound_bn_ur" AWSBundleName = "sound_bn"/> 
+<Language LangName="Urdu" LangCode="UR" LangBundleName="sound_bn_ur" AWSBundleName = "sound_ur"/>
+<Language LangName="Uzbek" LangCode="UZ" LangBundleName="sound_common" AWSBundleName = "sound_common"/> 
+</LanguagesBundleNames>

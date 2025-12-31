@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="100%"
+   height="100%"
+   viewBox="0 0 890 592"
+   version="1.1"
+   xml:space="preserve"
+   style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;"
+   id="svg35"
+   sodipodi:docname="Ball.svg"
+   inkscape:version="0.92.4 (5da689c313, 2019-01-14)"><metadata
+   id="metadata41"><rdf:RDF><cc:Work
+       rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
+         rdf:resource="http://purl.org/dc/dcmitype/StillImage" /></cc:Work></rdf:RDF></metadata><defs
+   id="defs39" /><sodipodi:namedview
+   pagecolor="#ffffff"
+   bordercolor="#666666"
+   borderopacity="1"
+   objecttolerance="10"
+   gridtolerance="10"
+   guidetolerance="10"
+   inkscape:pageopacity="0"
+   inkscape:pageshadow="2"
+   inkscape:window-width="1366"
+   inkscape:window-height="706"
+   id="namedview37"
+   showgrid="false"
+   inkscape:zoom="0.34389485"
+   inkscape:cx="400.40999"
+   inkscape:cy="490.11831"
+   inkscape:window-x="-8"
+   inkscape:window-y="-8"
+   inkscape:window-maximized="1"
+   inkscape:current-layer="svg35" />
+    <g
+   id="path9928"
+   transform="matrix(0.737899,-0.13418,0.128304,0.738944,0,0)">
+        <ellipse
+   cx="465.351"
+   cy="315.875"
+   rx="98.927"
+   ry="81.031"
+   style="fill:none;stroke:black;stroke-width:5px;"
+   id="ellipse2" />
+    </g>
+    <g
+   id="path9930"
+   transform="matrix(0.75,0,0,0.75,0,0)">
+        <circle
+   cx="584.336"
+   cy="390.159"
+   r="321.255"
+   style="fill:none;stroke:black;stroke-width:5px;"
+   id="circle5" />
+    </g>
+    <g
+   id="path9932"
+   transform="matrix(0.75,0,0,0.75,0,0)">
+        <path
+   d="M426.567,193.986C426.567,193.986 390.433,181.153 328.234,196.224"
+   style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:5px;stroke-linecap:butt;stroke-linejoin:miter;"
+   id="path8" />
+    </g>
+    <g
+   id="path9932-7"
+   transform="matrix(0.75,0,0,0.75,0,0)">
+        <path
+   d="m 539.31671,147.54203 c 0,0 13.64329,-39.21903 64.39929,-78.20303"
+   style="fill:none;fill-rule:nonzero;stroke:#000000;stroke-width:5px;stroke-linecap:butt;stroke-linejoin:miter"
+   id="path11"
+   inkscape:connector-curvature="0"
+   sodipodi:nodetypes="cc" />
+    </g>
+    <g
+   id="path9932-7-8"
+   transform="matrix(0.75,0,0,0.75,0,0)">
+        <path
+   d="M609.357,203.675C609.357,203.675 696.375,157.351 852.735,213.197"
+   style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:5px;stroke-linecap:butt;stroke-linejoin:miter;"
+   id="path14" />
+    </g>
+    <g
+   id="path9932-7-8-6"
+   transform="matrix(0.75,0,0,0.75,0,0)">
+        <path
+   d="M587.856,274.65C587.856,274.65 754.776,332.143 827.444,601.022"
+   style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:5px;stroke-linecap:butt;stroke-linejoin:miter;"
+   id="path17" />
+    </g>
+    <g
+   id="path9932-7-8-5"
+   transform="matrix(0.75,0,0,0.75,0,0)">
+        <path
+   d="M423.539,272.858C423.539,272.858 294.402,343.014 299.035,538.622"
+   style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:5px;stroke-linecap:butt;stroke-linejoin:miter;"
+   id="path20" />
+    </g>
+    <g
+   id="path9932-7-8-5-8"
+   transform="matrix(0.75,0,0,0.75,0,0)">
+        <path
+   d="M491.61,311.114C491.61,311.114 468.183,547.822 574.554,712.045"
+   style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:5px;stroke-linecap:butt;stroke-linejoin:miter;"
+   id="path23" />
+    </g>
+    <g
+   id="path10009"
+   transform="matrix(0.75,0,0,0.75,0,0)">
+        <path
+   d="M281.424,497.569C281.424,497.569 238.213,502.278 218.639,507.448C215.315,485.658 222.239,476.32 229.812,468.485C237.386,460.651 231.851,458.825 228.717,458.303C192.418,459.086 177.06,477.259 161.913,499.457C119.085,439.653 55.886,447.749 41.262,450.36C26.637,452.972 30.555,461.329 38.911,464.985C73.122,478.826 80.957,495.017 92.708,524.005C50.924,504.941 2.773,506.029 2.773,506.029"
+   style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:5px;"
+   id="path26" />
+    </g>
+    <g
+   id="path10011"
+   transform="matrix(0.75,0,0,0.75,0,0)">
+        <path
+   d="M887.389,498.673C887.389,498.673 950.326,496.062 984.014,516.954C975.044,496.979 961.716,488.227 950.326,482.221C942.491,478.826 943.797,471.513 956.855,471.775C969.912,472.036 1007.52,469.163 1028.67,498.934C1052.17,480.915 1068.63,463.157 1116.68,467.857C1120.34,469.163 1123.73,473.08 1115.37,478.565C1107.02,484.049 1083.25,499.195 1084.04,525.31C1117.24,507.81 1183.98,506.641 1183.98,506.641"
+   style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:5px;"
+   id="path29" />
+    </g>
+    <g
+   id="rect830-0"
+   transform="matrix(0.75,0,0,0.75,0,0)">
+        <rect
+   x="2.531"
+   y="2.528"
+   width="1181.66"
+   height="784.324"
+   style="fill:none;stroke:black;stroke-width:5px;stroke-linecap:butt;stroke-linejoin:miter;"
+   id="rect32" />
+    </g>
+</svg>

@@ -1,0 +1,138 @@
+{
+    "documentSize": {
+        "x": 890,
+        "y": 592
+    },
+    "layers": [
+        {
+            "name": "1_1.png",
+            "rect": [
+                443,
+                460,
+                488,
+                492
+            ],
+            "parentIndex": -1
+        },
+        {
+            "name": "3_3.png",
+            "rect": [
+                443,
+                110,
+                502,
+                142
+            ],
+            "parentIndex": -1
+        },
+        {
+            "name": "3_3.png",
+            "rect": [
+                90,
+                95,
+                149,
+                127
+            ],
+            "parentIndex": -1
+        },
+        {
+            "name": "2_2.png",
+            "rect": [
+                752,
+                418,
+                812,
+                450
+            ],
+            "parentIndex": -1
+        },
+        {
+            "name": "2_2.png",
+            "rect": [
+                438,
+                45,
+                498,
+                77
+            ],
+            "parentIndex": -1
+        },
+        {
+            "name": "5_5.png",
+            "rect": [
+                638,
+                531,
+                696,
+                563
+            ],
+            "parentIndex": -1
+        },
+        {
+            "name": "6_11.png",
+            "rect": [
+                606,
+                160,
+                672,
+                192
+            ],
+            "parentIndex": -1
+        },
+        {
+            "name": "6_11.png",
+            "rect": [
+                443,
+                175,
+                509,
+                207
+            ],
+            "parentIndex": -1
+        },
+        {
+            "name": "6_11.png",
+            "rect": [
+                256,
+                160,
+                322,
+                192
+            ],
+            "parentIndex": -1
+        },
+        {
+            "name": "4_4.png",
+            "rect": [
+                118,
+                395,
+                179,
+                427
+            ],
+            "parentIndex": -1
+        },
+        {
+            "name": "4_4.png",
+            "rect": [
+                438,
+                359,
+                499,
+                391
+            ],
+            "parentIndex": -1
+        },
+        {
+            "name": "1_1.png",
+            "rect": [
+                443,
+                256,
+                488,
+                288
+            ],
+            "parentIndex": -1
+        },
+        {
+            "name": "bg.png",
+            "rect": [
+                0,
+                0,
+                890,
+                592
+            ],
+            "parentIndex": -1
+        }
+    ]
+}
